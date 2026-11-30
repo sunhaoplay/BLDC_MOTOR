@@ -103,9 +103,13 @@ void HmiTask(void)
 	case KEY4_SHORT_PRESS:
 	{
 		// 清除之前的残留状态
- 		Test_Spin_Angle = 0.0f; 
+ 		// Test_Spin_Angle = 0.0f; 
 
 		// 启动强拖
+		PP_State = 1;
+    	PP_Step_Index = 0;
+    	pp_hold_timer = 0;
+    	pp_voltage = 0.0f;
 		MotorRun(); 
 		Motor.CtrlMode = OPEN_LOOP_SPIN;
 	}
@@ -132,15 +136,15 @@ void HmiTask(void)
 
 	case KEY1_DOUBLE_PRESS:
 	{
-		MotorRun();				 // 启动PWM
-		Motor.CtrlMode = IF_SMO; // 低速IF高速SMO
+		// MotorRun();				 // 启动PWM
+		// Motor.CtrlMode = IF_SMO; // 低速IF高速SMO
 	}
 	break;
 
 	case KEY1_LONG_PRESS:
 	{
-		MotorRun();				   // 启动PWM
-		Motor.CtrlMode = HFI_FLUX; // 低速HFI，高速磁链
+		// MotorRun();				   // 启动PWM
+		// Motor.CtrlMode = HFI_FLUX; // 低速HFI，高速磁链
 	}
 	break;
 

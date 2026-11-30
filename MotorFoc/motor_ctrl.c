@@ -476,8 +476,9 @@ void MotorModeSel(void)
 	}
     // 强拖模式 
     case OPEN_LOOP_SPIN:
-    {
-		paramidentParis();//极对数辨识
+    {	
+		ParamIdent_PolePairsTask();//极对数辨识
+		// paramidentParis();//极对数辨识
         // OpenLoopSpinControl();
         break;
     }

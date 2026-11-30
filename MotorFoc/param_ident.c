@@ -837,3 +837,101 @@ void paramidentParis(void)
     FocSvpwm();
 }
 
+volatile uint8_t  PP_State = 0;         // 状态机：0=空闲, 1=准备, 2=分步跳跃, 3=计算
+volatile int32_t  PP_Step_Cnts[4];      // 每次跳跃停稳后的位置
+volatile uint8_t  PP_Step_Index = 0;    // 当前跳到第几步 (0~3)
+// volatile int      PP_Result = 0;        // 最终算出来的极对数
+
+uint32_t   pp_hold_timer = 0;    // 保持计时器
+float      pp_voltage = 0.0f;    // 软启动电压
+volatile int32_t  PP_Total_Diff = 0;    // 累计的总机械刻度差
+volatile int32_t  PP_Last_Cnt = 0;      // 上一次的编码器位置
+void ParamIdent_PolePairsTask(void)
+{
+    switch (PP_State)
+    {
+        case 0: // 空闲
+            break;
+
+        case 1: // 【阶段1：初始对齐与记录起点】
+            pp_voltage += 0.001f; 
+            if (pp_voltage > 0.3f) pp_voltage = 0.3f; 
+
+            Ipark.Theta = 0.0f;
+            Ipark.Ds = pp_voltage;
+            Ipark.Qs = 0.0f;
+            IPARK_Cale((M_IPARK)&Ipark);
+            FocSvpwm();
+
+            pp_hold_timer++;
+            if (pp_hold_timer >= 20000U) // 保持 1 秒
+            {
+                PP_Last_Cnt = TIM3->CNT; // 记录初始位置
+                PP_Total_Diff = 0;       // 清空总差值
+                pp_hold_timer = 0;
+                PP_Step_Index = 0;
+                PP_State = 2;            
+            }
+            break;
+
+        case 2: // 【阶段2：分步跳跃与逐步累加】
+            pp_voltage = 0.3f; 
+
+            Ipark.Theta = (float)(PP_Step_Index + 1) * PI/2.0f;
+            Ipark.Ds = pp_voltage;
+            Ipark.Qs = 0.0f;
+            IPARK_Cale((M_IPARK)&Ipark);
+            FocSvpwm();
+
+            pp_hold_timer++;
+            if (pp_hold_timer >= 10000U) // 停顿 0.5 秒，等转子停稳
+            {
+                // 1. 读取当前编码器位置
+                int32_t current_cnt = TIM3->CNT; 
+                
+                // 2. 计算这一步的微小位移（短距离用 int16_t 完美解决过零溢出）
+                int16_t step_diff = (int16_t)(current_cnt - PP_Last_Cnt);
+                
+                // 3. 累加到总位移里
+                PP_Total_Diff += step_diff;
+                
+                // 4. 更新上一次位置，为下一步做准备
+                PP_Last_Cnt = current_cnt;
+                
+                pp_hold_timer = 0;
+                PP_Step_Index++;
+                
+                if (PP_Step_Index >= 16) // 跳满 4 圈电角度
+                {
+                    PP_State = 3; 
+                }
+            }
+            break;
+
+        case 3: // 【阶段3：计算与停机】
+            Ipark.Ds = 0.0f;
+            Ipark.Qs = 0.0f;
+            IPARK_Cale((M_IPARK)&Ipark);
+            FocSvpwm();
+
+            MotorStop();
+            Motor.CtrlMode = STOP;
+
+            // 取绝对值
+            int32_t final_diff = PP_Total_Diff;
+            if (final_diff < 0) final_diff = -final_diff;
+
+            // 计算机械圈数 (4096 替换为你实际的编码器一圈计数)
+            float mech_revs = (float)final_diff / 4096.0f; 
+            
+            if (mech_revs > 0.01f)
+            {
+                // 4 圈电角度 / 机械圈数 = 极对数
+                float pp_calc = 4.0f / mech_revs;
+                g_paramIdent.PP_Result = (int)(pp_calc + 0.5f); 
+            }
+            
+            PP_State = 0; 
+            break;
+    }
+}

@@ -65,6 +65,7 @@ typedef struct
     float result_Ld;                        /**< d 轴增量电感辨识结果，单位 H。 */
     float result_Lq;                        /**< q 轴增量电感辨识结果，单位 H。 */
     uint8_t  result_PP;                      /**< 电机极对数识别结果。 */
+    int PP_Result;
     float voltage_offset;                   /**< Rs 拟合得到的逆变器等效电压偏置，单位 V。 */
     float ld_voltage_offset;                /**< Ld 拟合截距对应的 d 轴电压偏置，单位 V。 */
     float lq_voltage_offset;                /**< Lq 拟合截距对应的 q 轴电压偏置，单位 V。 */
@@ -75,7 +76,10 @@ typedef struct
 
 /** @brief 参数辨识全局结果对象，结果仅保存在 RAM 中。 */
 extern volatile PARAM_IDENT_RESULT g_paramIdent;
-
+extern volatile uint8_t  PP_State ;         // 状态机：0=空闲, 1=准备, 2=分步跳跃, 3=计算
+extern volatile uint8_t  PP_Step_Index;    // 当前跳到第几步 (0~3)
+extern uint32_t   pp_hold_timer;    // 保持计时器
+extern float pp_voltage ;    // 软启动电压
 /** @brief 检查启动条件并进入参数辨识模式。 */
 void ParamIdent_Start(void);
 /** @brief 在 20kHz 控制中断中运行辨识状态机。 */
@@ -88,6 +92,7 @@ bool ParamIdent_IsRunning(void);
 void ParamIdent_MonitorModeExit(void);
 /** @brief 强托识别电机极对数。*/
 void paramidentParis(void);
+void ParamIdent_PolePairsTask(void);
 
 #endif
 
