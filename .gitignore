@@ -1,32 +1,28 @@
-# Keil MDK 编译产物与缓存
-*.axf
+# ====================== 编译输出 Makefile ======================
+# 可执行文件、elf、hex、bin、srec
 *.elf
-*.bin
 *.hex
-*.uvoptx
-*.uvguix.*
-*.lnp
-*.crf
+*.bin
+*.srec
+*.out
+*.axf
+
+# 目标文件、依赖文件、汇编中间文件
 *.o
 *.d
+*.su
 *.i
-*.sct
+*.s
+*.asm
 
-Listings/
-Objects/
-Debug/
-Release/
-RTE/
-*.pack
-
-# VSCode 本地配置
-.vscode/
-*.code-workspace
-
-# Windows 垃圾文件
-Thumbs.db
-.DS_Store
-
-# 日志、临时文件
+# 编译产生的列表、map、日志
+*.map
+*.lst
 *.log
-*.tmp
+
+# 编译输出文件夹（很多Makefile会输出到build/）
+build/
+out/
+output/
+obj/
+dep/

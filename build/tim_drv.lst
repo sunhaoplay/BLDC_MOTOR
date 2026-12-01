@@ -1,4 +1,4 @@
-ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccFJjNHg.s 			page 1
+ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccqwzokL.s 			page 1
 
 
    1              		.cpu cortex-m4
@@ -41,7 +41,7 @@ ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccFJjNHg.s 			page 1
   11:Sdrive/tim_drv.c **** #include "tim_drv.h"
   12:Sdrive/tim_drv.c **** #include "motor_ctrl.h"
   13:Sdrive/tim_drv.c **** ENCOSPEED EnCoSpeed;
-  14:Sdrive/tim_drv.c **** 
+  14:Sdrive/tim_drv.c **** float SpeedMrpmTemp=0.0;
   15:Sdrive/tim_drv.c **** /**
   16:Sdrive/tim_drv.c ****  * @brief 根据编码器计数增量计算机械转速和电气转速。
   17:Sdrive/tim_drv.c ****  *
@@ -58,7 +58,7 @@ ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccFJjNHg.s 			page 1
   32              		@ frame_needed = 0, uses_anonymous_args = 0
   33              		@ link register save eliminated.
   25:Sdrive/tim_drv.c **** 	static float SpeedMrpmFil = 0.0f;
-ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccFJjNHg.s 			page 2
+ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccqwzokL.s 			page 2
 
 
   34              		.loc 1 25 2 view .LVU1
@@ -66,10 +66,10 @@ ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccFJjNHg.s 			page 1
   27:Sdrive/tim_drv.c **** 	EnCoSpeed.EncoderCnt = TIM3->CNT; // 当前CNT的值+溢出次数*定时器的脉冲触发数
   35              		.loc 1 27 2 view .LVU2
   36              		.loc 1 27 29 is_stmt 0 view .LVU3
-  37 0000 1B4B     		ldr	r3, .L4
+  37 0000 1D4B     		ldr	r3, .L4
   38 0002 5A6A     		ldr	r2, [r3, #36]
   39              		.loc 1 27 23 view .LVU4
-  40 0004 1B4B     		ldr	r3, .L4+4
+  40 0004 1D4B     		ldr	r3, .L4+4
   41 0006 1A60     		str	r2, [r3]
   28:Sdrive/tim_drv.c **** 
   29:Sdrive/tim_drv.c **** 	int32_t Diff = (int32_t)((uint32_t)EnCoSpeed.EncoderCnt - (uint32_t)EnCoSpeed.EncoLastCnt); // 利
@@ -85,7 +85,7 @@ ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccFJjNHg.s 			page 1
   48              		.loc 1 32 2 is_stmt 1 view .LVU8
   49              		.loc 1 32 5 is_stmt 0 view .LVU9
   50 000c B3F5006F 		cmp	r3, #2048
-  51 0010 28DD     		ble	.L2
+  51 0010 2BDD     		ble	.L2
   33:Sdrive/tim_drv.c **** 		Diff -= (int32_t)TIM3_PULSE;
   52              		.loc 1 33 3 is_stmt 1 view .LVU10
   53              		.loc 1 33 8 is_stmt 0 view .LVU11
@@ -95,101 +95,103 @@ ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccFJjNHg.s 			page 1
   34:Sdrive/tim_drv.c **** 	else if (Diff < -(int32_t)(TIM3_PULSE / 2))
   35:Sdrive/tim_drv.c **** 		Diff += (int32_t)TIM3_PULSE;
   36:Sdrive/tim_drv.c **** 
-  37:Sdrive/tim_drv.c **** 	float SpeedMrpmTemp = ((float)Diff * ((float)ENCODER_FRQ / (float)ENCODE_PULSE));
+  37:Sdrive/tim_drv.c **** 	SpeedMrpmTemp = ((float)Diff * ((float)ENCODER_FRQ / (float)ENCODE_PULSE));
   57              		.loc 1 37 2 is_stmt 1 view .LVU12
-  58              		.loc 1 37 25 is_stmt 0 view .LVU13
+  58              		.loc 1 37 19 is_stmt 0 view .LVU13
   59 0016 07EE903A 		vmov	s15, r3	@ int
   60 001a F8EEE77A 		vcvt.f32.s32	s15, s15
-  61              		.loc 1 37 8 view .LVU14
-  62 001e 9FED167A 		vldr.32	s14, .L4+8
+  61              		.loc 1 37 31 view .LVU14
+  62 001e 9FED187A 		vldr.32	s14, .L4+8
   63 0022 67EE877A 		vmul.f32	s15, s15, s14
-  64              	.LVL2:
+  64              		.loc 1 37 16 view .LVU15
+  65 0026 174B     		ldr	r3, .L4+12
+  66              	.LVL2:
+  67              		.loc 1 37 16 view .LVU16
+  68 0028 C3ED007A 		vstr.32	s15, [r3]
   38:Sdrive/tim_drv.c **** 
   39:Sdrive/tim_drv.c **** 	SpeedMrpmFil = (LPF_U_A * SpeedMrpmTemp) + (LPF_U_B * SpeedMrpmFil);
-  65              		.loc 1 39 2 is_stmt 1 view .LVU15
-  66              		.loc 1 39 26 is_stmt 0 view .LVU16
-  67 0026 9FED157A 		vldr.32	s14, .L4+12
-  68 002a 67EE877A 		vmul.f32	s15, s15, s14
-  69              	.LVL3:
-  70              		.loc 1 39 54 view .LVU17
-  71 002e 144B     		ldr	r3, .L4+16
-  72              	.LVL4:
-  73              		.loc 1 39 54 view .LVU18
-  74 0030 93ED007A 		vldr.32	s14, [r3]
-  75 0034 DFED136A 		vldr.32	s13, .L4+20
-  76 0038 27EE267A 		vmul.f32	s14, s14, s13
-ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccFJjNHg.s 			page 3
+  69              		.loc 1 39 2 is_stmt 1 view .LVU17
+  70              		.loc 1 39 26 is_stmt 0 view .LVU18
+  71 002c 9FED167A 		vldr.32	s14, .L4+16
+  72 0030 67EE877A 		vmul.f32	s15, s15, s14
+  73              		.loc 1 39 54 view .LVU19
+  74 0034 154B     		ldr	r3, .L4+20
+  75 0036 93ED007A 		vldr.32	s14, [r3]
+  76 003a DFED156A 		vldr.32	s13, .L4+24
+ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccqwzokL.s 			page 3
 
 
-  77              		.loc 1 39 43 view .LVU19
-  78 003c 77EE877A 		vadd.f32	s15, s15, s14
-  79              		.loc 1 39 15 view .LVU20
-  80 0040 C3ED007A 		vstr.32	s15, [r3]
+  77 003e 27EE267A 		vmul.f32	s14, s14, s13
+  78              		.loc 1 39 43 view .LVU20
+  79 0042 77EE877A 		vadd.f32	s15, s15, s14
+  80              		.loc 1 39 15 view .LVU21
+  81 0046 C3ED007A 		vstr.32	s15, [r3]
   40:Sdrive/tim_drv.c **** 
   41:Sdrive/tim_drv.c **** 	Motor.speed_M_rpm = SpeedMrpmFil;
-  81              		.loc 1 41 2 is_stmt 1 view .LVU21
-  82              		.loc 1 41 20 is_stmt 0 view .LVU22
-  83 0044 104B     		ldr	r3, .L4+24
-  84 0046 C3ED027A 		vstr.32	s15, [r3, #8]
+  82              		.loc 1 41 2 is_stmt 1 view .LVU22
+  83              		.loc 1 41 20 is_stmt 0 view .LVU23
+  84 004a 124B     		ldr	r3, .L4+28
+  85 004c C3ED027A 		vstr.32	s15, [r3, #8]
   42:Sdrive/tim_drv.c **** 
   43:Sdrive/tim_drv.c **** 	Motor.speed_E_rpm = Motor.speed_M_rpm * Motor.P; // 电角速度 = 机械角速度 * 极对数
-  85              		.loc 1 43 2 is_stmt 1 view .LVU23
-  86              		.loc 1 43 47 is_stmt 0 view .LVU24
-  87 004a 93F82410 		ldrb	r1, [r3, #36]	@ zero_extendqisi2
-  88 004e 07EE101A 		vmov	s14, r1	@ int
-  89              		.loc 1 43 40 view .LVU25
-  90 0052 B8EEC77A 		vcvt.f32.s32	s14, s14
-  91 0056 67EE277A 		vmul.f32	s15, s14, s15
-  92              		.loc 1 43 20 view .LVU26
-  93 005a C3ED037A 		vstr.32	s15, [r3, #12]
+  86              		.loc 1 43 2 is_stmt 1 view .LVU24
+  87              		.loc 1 43 47 is_stmt 0 view .LVU25
+  88 0050 93F82410 		ldrb	r1, [r3, #36]	@ zero_extendqisi2
+  89 0054 07EE101A 		vmov	s14, r1	@ int
+  90              		.loc 1 43 40 view .LVU26
+  91 0058 B8EEC77A 		vcvt.f32.s32	s14, s14
+  92 005c 67EE277A 		vmul.f32	s15, s14, s15
+  93              		.loc 1 43 20 view .LVU27
+  94 0060 C3ED037A 		vstr.32	s15, [r3, #12]
   44:Sdrive/tim_drv.c **** 	EnCoSpeed.EncoLastCnt = EnCoSpeed.EncoderCnt;
-  94              		.loc 1 44 2 is_stmt 1 view .LVU27
-  95              		.loc 1 44 24 is_stmt 0 view .LVU28
-  96 005e 054B     		ldr	r3, .L4+4
-  97 0060 5A60     		str	r2, [r3, #4]
+  95              		.loc 1 44 2 is_stmt 1 view .LVU28
+  96              		.loc 1 44 24 is_stmt 0 view .LVU29
+  97 0064 054B     		ldr	r3, .L4+4
+  98 0066 5A60     		str	r2, [r3, #4]
   45:Sdrive/tim_drv.c **** }
-  98              		.loc 1 45 1 view .LVU29
-  99 0062 7047     		bx	lr
- 100              	.LVL5:
- 101              	.L2:
+  99              		.loc 1 45 1 view .LVU30
+ 100 0068 7047     		bx	lr
+ 101              	.LVL3:
+ 102              	.L2:
   34:Sdrive/tim_drv.c **** 		Diff += (int32_t)TIM3_PULSE;
- 102              		.loc 1 34 7 is_stmt 1 view .LVU30
+ 103              		.loc 1 34 7 is_stmt 1 view .LVU31
   34:Sdrive/tim_drv.c **** 		Diff += (int32_t)TIM3_PULSE;
- 103              		.loc 1 34 10 is_stmt 0 view .LVU31
- 104 0064 13F5006F 		cmn	r3, #2048
- 105 0068 D5DA     		bge	.L3
+ 104              		.loc 1 34 10 is_stmt 0 view .LVU32
+ 105 006a 13F5006F 		cmn	r3, #2048
+ 106 006e D2DA     		bge	.L3
   35:Sdrive/tim_drv.c **** 
- 106              		.loc 1 35 3 is_stmt 1 view .LVU32
+ 107              		.loc 1 35 3 is_stmt 1 view .LVU33
   35:Sdrive/tim_drv.c **** 
- 107              		.loc 1 35 8 is_stmt 0 view .LVU33
- 108 006a 03F58053 		add	r3, r3, #4096
- 109              	.LVL6:
+ 108              		.loc 1 35 8 is_stmt 0 view .LVU34
+ 109 0070 03F58053 		add	r3, r3, #4096
+ 110              	.LVL4:
   35:Sdrive/tim_drv.c **** 
- 110              		.loc 1 35 8 view .LVU34
- 111 006e D2E7     		b	.L3
- 112              	.L5:
- 113              		.align	2
- 114              	.L4:
- 115 0070 00040040 		.word	1073742848
- 116 0074 00000000 		.word	EnCoSpeed
- 117 0078 007C1243 		.word	1125284864
- 118 007c 13617D3C 		.word	1014849811
- 119 0080 00000000 		.word	SpeedMrpmFil.0
- 120 0084 7C0A7C3F 		.word	1065093756
- 121 0088 00000000 		.word	Motor
- 122              		.cfi_endproc
-ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccFJjNHg.s 			page 4
+ 111              		.loc 1 35 8 view .LVU35
+ 112 0074 CFE7     		b	.L3
+ 113              	.L5:
+ 114 0076 00BF     		.align	2
+ 115              	.L4:
+ 116 0078 00040040 		.word	1073742848
+ 117 007c 00000000 		.word	EnCoSpeed
+ 118 0080 007C1243 		.word	1125284864
+ 119 0084 00000000 		.word	SpeedMrpmTemp
+ 120 0088 13617D3C 		.word	1014849811
+ 121 008c 00000000 		.word	SpeedMrpmFil.0
+ 122 0090 7C0A7C3F 		.word	1065093756
+ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccqwzokL.s 			page 4
 
 
- 123              	.LFE272:
- 125              		.section	.text.MotorAngleGet,"ax",%progbits
- 126              		.align	1
- 127              		.global	MotorAngleGet
- 128              		.syntax unified
- 129              		.thumb
- 130              		.thumb_func
- 132              	MotorAngleGet:
- 133              	.LFB273:
+ 123 0094 00000000 		.word	Motor
+ 124              		.cfi_endproc
+ 125              	.LFE272:
+ 127              		.section	.text.MotorAngleGet,"ax",%progbits
+ 128              		.align	1
+ 129              		.global	MotorAngleGet
+ 130              		.syntax unified
+ 131              		.thumb
+ 132              		.thumb_func
+ 134              	MotorAngleGet:
+ 135              	.LFB273:
   46:Sdrive/tim_drv.c **** 
   47:Sdrive/tim_drv.c **** /**
   48:Sdrive/tim_drv.c ****  * @brief 把编码器机械位置换算为一个周期内的转子电角度。
@@ -199,132 +201,139 @@ ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccFJjNHg.s 			page 1
   52:Sdrive/tim_drv.c ****  */
   53:Sdrive/tim_drv.c **** void MotorAngleGet(void)
   54:Sdrive/tim_drv.c **** {
- 134              		.loc 1 54 1 is_stmt 1 view -0
- 135              		.cfi_startproc
- 136              		@ args = 0, pretend = 0, frame = 0
- 137              		@ frame_needed = 0, uses_anonymous_args = 0
- 138              		@ link register save eliminated.
+ 136              		.loc 1 54 1 is_stmt 1 view -0
+ 137              		.cfi_startproc
+ 138              		@ args = 0, pretend = 0, frame = 0
+ 139              		@ frame_needed = 0, uses_anonymous_args = 0
+ 140              		@ link register save eliminated.
   55:Sdrive/tim_drv.c **** 	Motor.E_theta = (float)TIM3->CNT / ENCODE_PULSE * PIX2 * Motor.P; // CNT/4096(编码器转一圈�
- 139              		.loc 1 55 2 view .LVU36
- 140              		.loc 1 55 29 is_stmt 0 view .LVU37
- 141 0000 1D4B     		ldr	r3, .L11
- 142 0002 D3ED097A 		vldr.32	s15, [r3, #36]	@ int
- 143              		.loc 1 55 18 view .LVU38
- 144 0006 F8EE677A 		vcvt.f32.u32	s15, s15
- 145              		.loc 1 55 35 view .LVU39
- 146 000a 9FED1C7A 		vldr.32	s14, .L11+4
- 147 000e 67EE877A 		vmul.f32	s15, s15, s14
- 148              		.loc 1 55 50 view .LVU40
- 149 0012 9FED1B7A 		vldr.32	s14, .L11+8
- 150 0016 67EE877A 		vmul.f32	s15, s15, s14
- 151              		.loc 1 55 64 view .LVU41
- 152 001a 1A4B     		ldr	r3, .L11+12
- 153 001c 93F82420 		ldrb	r2, [r3, #36]	@ zero_extendqisi2
- 154 0020 07EE102A 		vmov	s14, r2	@ int
- 155              		.loc 1 55 57 view .LVU42
- 156 0024 B8EEC77A 		vcvt.f32.s32	s14, s14
- 157 0028 67EE277A 		vmul.f32	s15, s14, s15
- 158              		.loc 1 55 16 view .LVU43
- 159 002c C3ED017A 		vstr.32	s15, [r3, #4]
+ 141              		.loc 1 55 2 view .LVU37
+ 142              		.loc 1 55 29 is_stmt 0 view .LVU38
+ 143 0000 1D4B     		ldr	r3, .L11
+ 144 0002 D3ED097A 		vldr.32	s15, [r3, #36]	@ int
+ 145              		.loc 1 55 18 view .LVU39
+ 146 0006 F8EE677A 		vcvt.f32.u32	s15, s15
+ 147              		.loc 1 55 35 view .LVU40
+ 148 000a 9FED1C7A 		vldr.32	s14, .L11+4
+ 149 000e 67EE877A 		vmul.f32	s15, s15, s14
+ 150              		.loc 1 55 50 view .LVU41
+ 151 0012 9FED1B7A 		vldr.32	s14, .L11+8
+ 152 0016 67EE877A 		vmul.f32	s15, s15, s14
+ 153              		.loc 1 55 64 view .LVU42
+ 154 001a 1A4B     		ldr	r3, .L11+12
+ 155 001c 93F82420 		ldrb	r2, [r3, #36]	@ zero_extendqisi2
+ 156 0020 07EE102A 		vmov	s14, r2	@ int
+ 157              		.loc 1 55 57 view .LVU43
+ 158 0024 B8EEC77A 		vcvt.f32.s32	s14, s14
+ 159 0028 67EE277A 		vmul.f32	s15, s14, s15
+ 160              		.loc 1 55 16 view .LVU44
+ 161 002c C3ED017A 		vstr.32	s15, [r3, #4]
   56:Sdrive/tim_drv.c **** 
   57:Sdrive/tim_drv.c **** 	while (Motor.E_theta >= PIX2)
- 160              		.loc 1 57 2 is_stmt 1 view .LVU44
- 161              		.loc 1 57 8 is_stmt 0 view .LVU45
- 162 0030 06E0     		b	.L7
- 163              	.L8:
+ 162              		.loc 1 57 2 is_stmt 1 view .LVU45
+ 163              		.loc 1 57 8 is_stmt 0 view .LVU46
+ 164 0030 06E0     		b	.L7
+ 165              	.L8:
   58:Sdrive/tim_drv.c **** 		Motor.E_theta -= PIX2;
- 164              		.loc 1 58 3 is_stmt 1 view .LVU46
- 165              		.loc 1 58 17 is_stmt 0 view .LVU47
- 166 0032 9FED137A 		vldr.32	s14, .L11+8
- 167 0036 77EEC77A 		vsub.f32	s15, s15, s14
- 168 003a 124B     		ldr	r3, .L11+12
-ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccFJjNHg.s 			page 5
+ 166              		.loc 1 58 3 is_stmt 1 view .LVU47
+ 167              		.loc 1 58 17 is_stmt 0 view .LVU48
+ 168 0032 9FED137A 		vldr.32	s14, .L11+8
+ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccqwzokL.s 			page 5
 
 
- 169 003c C3ED017A 		vstr.32	s15, [r3, #4]
- 170              	.L7:
+ 169 0036 77EEC77A 		vsub.f32	s15, s15, s14
+ 170 003a 124B     		ldr	r3, .L11+12
+ 171 003c C3ED017A 		vstr.32	s15, [r3, #4]
+ 172              	.L7:
   57:Sdrive/tim_drv.c **** 		Motor.E_theta -= PIX2;
- 171              		.loc 1 57 23 is_stmt 1 view .LVU48
+ 173              		.loc 1 57 23 is_stmt 1 view .LVU49
   57:Sdrive/tim_drv.c **** 		Motor.E_theta -= PIX2;
- 172              		.loc 1 57 14 is_stmt 0 view .LVU49
- 173 0040 104B     		ldr	r3, .L11+12
- 174 0042 D3ED017A 		vldr.32	s15, [r3, #4]
+ 174              		.loc 1 57 14 is_stmt 0 view .LVU50
+ 175 0040 104B     		ldr	r3, .L11+12
+ 176 0042 D3ED017A 		vldr.32	s15, [r3, #4]
   57:Sdrive/tim_drv.c **** 		Motor.E_theta -= PIX2;
- 175              		.loc 1 57 23 view .LVU50
- 176 0046 9FED0E7A 		vldr.32	s14, .L11+8
- 177 004a F4EEC77A 		vcmpe.f32	s15, s14
- 178 004e F1EE10FA 		vmrs	APSR_nzcv, FPSCR
- 179 0052 EEDA     		bge	.L8
- 180 0054 06E0     		b	.L9
- 181              	.L10:
+ 177              		.loc 1 57 23 view .LVU51
+ 178 0046 9FED0E7A 		vldr.32	s14, .L11+8
+ 179 004a F4EEC77A 		vcmpe.f32	s15, s14
+ 180 004e F1EE10FA 		vmrs	APSR_nzcv, FPSCR
+ 181 0052 EEDA     		bge	.L8
+ 182 0054 06E0     		b	.L9
+ 183              	.L10:
   59:Sdrive/tim_drv.c **** 	while (Motor.E_theta < 0.0f)
   60:Sdrive/tim_drv.c **** 		Motor.E_theta += PIX2;
- 182              		.loc 1 60 3 is_stmt 1 view .LVU51
- 183              		.loc 1 60 17 is_stmt 0 view .LVU52
- 184 0056 9FED0A7A 		vldr.32	s14, .L11+8
- 185 005a 77EE877A 		vadd.f32	s15, s15, s14
- 186 005e 094B     		ldr	r3, .L11+12
- 187 0060 C3ED017A 		vstr.32	s15, [r3, #4]
- 188              	.L9:
+ 184              		.loc 1 60 3 is_stmt 1 view .LVU52
+ 185              		.loc 1 60 17 is_stmt 0 view .LVU53
+ 186 0056 9FED0A7A 		vldr.32	s14, .L11+8
+ 187 005a 77EE877A 		vadd.f32	s15, s15, s14
+ 188 005e 094B     		ldr	r3, .L11+12
+ 189 0060 C3ED017A 		vstr.32	s15, [r3, #4]
+ 190              	.L9:
   59:Sdrive/tim_drv.c **** 	while (Motor.E_theta < 0.0f)
- 189              		.loc 1 59 23 is_stmt 1 view .LVU53
+ 191              		.loc 1 59 23 is_stmt 1 view .LVU54
   59:Sdrive/tim_drv.c **** 	while (Motor.E_theta < 0.0f)
- 190              		.loc 1 59 14 is_stmt 0 view .LVU54
- 191 0064 074B     		ldr	r3, .L11+12
- 192 0066 D3ED017A 		vldr.32	s15, [r3, #4]
+ 192              		.loc 1 59 14 is_stmt 0 view .LVU55
+ 193 0064 074B     		ldr	r3, .L11+12
+ 194 0066 D3ED017A 		vldr.32	s15, [r3, #4]
   59:Sdrive/tim_drv.c **** 	while (Motor.E_theta < 0.0f)
- 193              		.loc 1 59 23 view .LVU55
- 194 006a F5EEC07A 		vcmpe.f32	s15, #0
- 195 006e F1EE10FA 		vmrs	APSR_nzcv, FPSCR
- 196 0072 F0D4     		bmi	.L10
+ 195              		.loc 1 59 23 view .LVU56
+ 196 006a F5EEC07A 		vcmpe.f32	s15, #0
+ 197 006e F1EE10FA 		vmrs	APSR_nzcv, FPSCR
+ 198 0072 F0D4     		bmi	.L10
   61:Sdrive/tim_drv.c **** }
- 197              		.loc 1 61 1 view .LVU56
- 198 0074 7047     		bx	lr
- 199              	.L12:
- 200 0076 00BF     		.align	2
- 201              	.L11:
- 202 0078 00040040 		.word	1073742848
- 203 007c 00008039 		.word	964689920
- 204 0080 DB0FC940 		.word	1086918619
- 205 0084 00000000 		.word	Motor
- 206              		.cfi_endproc
- 207              	.LFE273:
- 209              		.section	.bss.SpeedMrpmFil.0,"aw",%nobits
- 210              		.align	2
- 213              	SpeedMrpmFil.0:
- 214 0000 00000000 		.space	4
- 215              		.global	EnCoSpeed
- 216              		.section	.bss.EnCoSpeed,"aw",%nobits
- 217              		.align	2
- 220              	EnCoSpeed:
- 221 0000 00000000 		.space	12
-ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccFJjNHg.s 			page 6
+ 199              		.loc 1 61 1 view .LVU57
+ 200 0074 7047     		bx	lr
+ 201              	.L12:
+ 202 0076 00BF     		.align	2
+ 203              	.L11:
+ 204 0078 00040040 		.word	1073742848
+ 205 007c 00008039 		.word	964689920
+ 206 0080 DB0FC940 		.word	1086918619
+ 207 0084 00000000 		.word	Motor
+ 208              		.cfi_endproc
+ 209              	.LFE273:
+ 211              		.section	.bss.SpeedMrpmFil.0,"aw",%nobits
+ 212              		.align	2
+ 215              	SpeedMrpmFil.0:
+ 216 0000 00000000 		.space	4
+ 217              		.global	SpeedMrpmTemp
+ 218              		.section	.bss.SpeedMrpmTemp,"aw",%nobits
+ 219              		.align	2
+ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccqwzokL.s 			page 6
 
 
- 221      00000000 
- 221      00000000 
- 222              		.text
- 223              	.Letext0:
- 224              		.file 2 "C:\\Users\\sunhao\\AppData\\Local\\stm32cube\\bundles\\gnu-tools-for-stm32\\14.3.1+st.2\\
- 225              		.file 3 "C:\\Users\\sunhao\\AppData\\Local\\stm32cube\\bundles\\gnu-tools-for-stm32\\14.3.1+st.2\\
- 226              		.file 4 "Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f407xx.h"
- 227              		.file 5 "Sdrive/tim_drv.h"
- 228              		.file 6 "MotorFoc/motor_ctrl.h"
-ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccFJjNHg.s 			page 7
+ 222              	SpeedMrpmTemp:
+ 223 0000 00000000 		.space	4
+ 224              		.global	EnCoSpeed
+ 225              		.section	.bss.EnCoSpeed,"aw",%nobits
+ 226              		.align	2
+ 229              	EnCoSpeed:
+ 230 0000 00000000 		.space	12
+ 230      00000000 
+ 230      00000000 
+ 231              		.text
+ 232              	.Letext0:
+ 233              		.file 2 "C:\\Users\\sunhao\\AppData\\Local\\stm32cube\\bundles\\gnu-tools-for-stm32\\14.3.1+st.2\\
+ 234              		.file 3 "C:\\Users\\sunhao\\AppData\\Local\\stm32cube\\bundles\\gnu-tools-for-stm32\\14.3.1+st.2\\
+ 235              		.file 4 "Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f407xx.h"
+ 236              		.file 5 "Sdrive/tim_drv.h"
+ 237              		.file 6 "MotorFoc/motor_ctrl.h"
+ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccqwzokL.s 			page 7
 
 
 DEFINED SYMBOLS
                             *ABS*:00000000 tim_drv.c
-C:\Users\sunhao\AppData\Local\Temp\ccFJjNHg.s:21     .text.MotorSpeedGet:00000000 $t
-C:\Users\sunhao\AppData\Local\Temp\ccFJjNHg.s:27     .text.MotorSpeedGet:00000000 MotorSpeedGet
-C:\Users\sunhao\AppData\Local\Temp\ccFJjNHg.s:115    .text.MotorSpeedGet:00000070 $d
-C:\Users\sunhao\AppData\Local\Temp\ccFJjNHg.s:220    .bss.EnCoSpeed:00000000 EnCoSpeed
-C:\Users\sunhao\AppData\Local\Temp\ccFJjNHg.s:213    .bss.SpeedMrpmFil.0:00000000 SpeedMrpmFil.0
-C:\Users\sunhao\AppData\Local\Temp\ccFJjNHg.s:126    .text.MotorAngleGet:00000000 $t
-C:\Users\sunhao\AppData\Local\Temp\ccFJjNHg.s:132    .text.MotorAngleGet:00000000 MotorAngleGet
-C:\Users\sunhao\AppData\Local\Temp\ccFJjNHg.s:202    .text.MotorAngleGet:00000078 $d
-C:\Users\sunhao\AppData\Local\Temp\ccFJjNHg.s:210    .bss.SpeedMrpmFil.0:00000000 $d
-C:\Users\sunhao\AppData\Local\Temp\ccFJjNHg.s:217    .bss.EnCoSpeed:00000000 $d
+C:\Users\sunhao\AppData\Local\Temp\ccqwzokL.s:21     .text.MotorSpeedGet:00000000 $t
+C:\Users\sunhao\AppData\Local\Temp\ccqwzokL.s:27     .text.MotorSpeedGet:00000000 MotorSpeedGet
+C:\Users\sunhao\AppData\Local\Temp\ccqwzokL.s:116    .text.MotorSpeedGet:00000078 $d
+C:\Users\sunhao\AppData\Local\Temp\ccqwzokL.s:229    .bss.EnCoSpeed:00000000 EnCoSpeed
+C:\Users\sunhao\AppData\Local\Temp\ccqwzokL.s:222    .bss.SpeedMrpmTemp:00000000 SpeedMrpmTemp
+C:\Users\sunhao\AppData\Local\Temp\ccqwzokL.s:215    .bss.SpeedMrpmFil.0:00000000 SpeedMrpmFil.0
+C:\Users\sunhao\AppData\Local\Temp\ccqwzokL.s:128    .text.MotorAngleGet:00000000 $t
+C:\Users\sunhao\AppData\Local\Temp\ccqwzokL.s:134    .text.MotorAngleGet:00000000 MotorAngleGet
+C:\Users\sunhao\AppData\Local\Temp\ccqwzokL.s:204    .text.MotorAngleGet:00000078 $d
+C:\Users\sunhao\AppData\Local\Temp\ccqwzokL.s:212    .bss.SpeedMrpmFil.0:00000000 $d
+C:\Users\sunhao\AppData\Local\Temp\ccqwzokL.s:219    .bss.SpeedMrpmTemp:00000000 $d
+C:\Users\sunhao\AppData\Local\Temp\ccqwzokL.s:226    .bss.EnCoSpeed:00000000 $d
 
 UNDEFINED SYMBOLS
 Motor

@@ -194,6 +194,12 @@ void HAL_ADCEx_InjectedConvCpltCallback(ADC_HandleTypeDef *hadc)
         // SpeedCloseloop(1200, 1);
         // FocSvpwm();
         /* 采样完成时应处于下数，新的三相 CCR 应在随后的谷底前写完。 */
+            if (++EnCoSpeed.SpeedClock >= SPEED_CNT)
+        {
+            EnCoSpeed.SpeedClock = 0U;
+            MotorAngleGet();
+            MotorSpeedGet();
+        }
         MotorModeSel(); // 控制模式选择
         const uint32_t count = TIM1->CNT;
         const uint32_t elapsed = DWT->CYCCNT - start_cycles;
@@ -202,12 +208,7 @@ void HAL_ADCEx_InjectedConvCpltCallback(ADC_HandleTypeDef *hadc)
         /* 测速系数按 PWM_FRQ / SPEED_CNT 定义，使用同样的调用分频。
          * 放在 CCR 写入后，不推迟本拍占空比计算。
          */
-        if (++EnCoSpeed.SpeedClock >= SPEED_CNT)
-        {
-            EnCoSpeed.SpeedClock = 0U;
-            MotorAngleGet();
-            MotorSpeedGet();
-        }
+
         FocWaveCapture(AdcPara.CurU, AdcPara.CurV, AdcPara.CurW);
     }
     if (AdcFault == 0U)

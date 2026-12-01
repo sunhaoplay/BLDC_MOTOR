@@ -11,7 +11,7 @@
 #include "tim_drv.h"
 #include "motor_ctrl.h"
 ENCOSPEED EnCoSpeed;
-
+float SpeedMrpmTemp=0.0;
 /**
  * @brief 根据编码器计数增量计算机械转速和电气转速。
  *
@@ -34,7 +34,7 @@ void MotorSpeedGet(void)
 	else if (Diff < -(int32_t)(TIM3_PULSE / 2))
 		Diff += (int32_t)TIM3_PULSE;
 
-	float SpeedMrpmTemp = ((float)Diff * ((float)ENCODER_FRQ / (float)ENCODE_PULSE));
+	SpeedMrpmTemp = ((float)Diff * ((float)ENCODER_FRQ / (float)ENCODE_PULSE));
 
 	SpeedMrpmFil = (LPF_U_A * SpeedMrpmTemp) + (LPF_U_B * SpeedMrpmFil);
 

@@ -1769,7 +1769,7 @@ LOAD C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+
                 0x08000000                g_pfnVectors
                 0x08000188                        . = ALIGN (0x4)
 
-.text           0x08000190     0x9cdc
+.text           0x08000190     0x9cfc
                 0x08000190                        . = ALIGN (0x4)
  *(.text)
  .text          0x08000190       0x40 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtbegin.o
@@ -2266,573 +2266,572 @@ LOAD C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+
                 0x08004c20       0x98 build/arm_cos_f32.o
                 0x08004c20                arm_cos_f32
  .text.MotorSpeedGet
-                0x08004cb8       0x8c build/tim_drv.o
+                0x08004cb8       0x98 build/tim_drv.o
                 0x08004cb8                MotorSpeedGet
  .text.MotorAngleGet
-                0x08004d44       0x88 build/tim_drv.o
-                0x08004d44                MotorAngleGet
- .text.AdcFail  0x08004dcc       0x14 build/adc_drv.o
+                0x08004d50       0x88 build/tim_drv.o
+                0x08004d50                MotorAngleGet
+ .text.AdcFail  0x08004dd8       0x14 build/adc_drv.o
  .text.AdcSlowStart
-                0x08004de0       0x64 build/adc_drv.o
+                0x08004dec       0x64 build/adc_drv.o
  .text.AdcSamplingStart
-                0x08004e44       0xb4 build/adc_drv.o
-                0x08004e44                AdcSamplingStart
+                0x08004e50       0xb4 build/adc_drv.o
+                0x08004e50                AdcSamplingStart
  .text.AdcSampleOffset
-                0x08004ef8       0x78 build/adc_drv.o
-                0x08004ef8                AdcSampleOffset
- .text.GetAdc   0x08004f70      0x158 build/adc_drv.o
-                0x08004f70                GetAdc
+                0x08004f04       0x78 build/adc_drv.o
+                0x08004f04                AdcSampleOffset
+ .text.GetAdc   0x08004f7c      0x158 build/adc_drv.o
+                0x08004f7c                GetAdc
  .text.HAL_ADC_ConvCpltCallback
-                0x080050c8       0xbc build/adc_drv.o
-                0x080050c8                HAL_ADC_ConvCpltCallback
+                0x080050d4       0xbc build/adc_drv.o
+                0x080050d4                HAL_ADC_ConvCpltCallback
  .text.HAL_ADCEx_InjectedConvCpltCallback
-                0x08005184       0xf8 build/adc_drv.o
-                0x08005184                HAL_ADCEx_InjectedConvCpltCallback
+                0x08005190       0xf8 build/adc_drv.o
+                0x08005190                HAL_ADCEx_InjectedConvCpltCallback
  .text.HAL_ADC_ErrorCallback
-                0x0800527c       0x28 build/adc_drv.o
-                0x0800527c                HAL_ADC_ErrorCallback
+                0x08005288       0x28 build/adc_drv.o
+                0x08005288                HAL_ADC_ErrorCallback
  .text.FocWaveInit
-                0x080052a4       0x9c build/foc_wave.o
-                0x080052a4                FocWaveInit
+                0x080052b0       0x9c build/foc_wave.o
+                0x080052b0                FocWaveInit
  .text.FocWaveCapture
-                0x08005340       0xe8 build/foc_wave.o
-                0x08005340                FocWaveCapture
+                0x0800534c       0xf0 build/foc_wave.o
+                0x0800534c                FocWaveCapture
  .text.FocWaveService
-                0x08005428       0xf0 build/foc_wave.o
-                0x08005428                FocWaveService
+                0x0800543c       0xf0 build/foc_wave.o
+                0x0800543c                FocWaveService
  .text.TurnOnLed
-                0x08005518       0x20 build/led_drv.o
-                0x08005518                TurnOnLed
+                0x0800552c       0x20 build/led_drv.o
+                0x0800552c                TurnOnLed
  .text.TurnOffLed
-                0x08005538       0x20 build/led_drv.o
-                0x08005538                TurnOffLed
- .text.LedTask  0x08005558       0x38 build/led_drv.o
-                0x08005558                LedTask
- .text.KeyScan  0x08005590      0x1b0 build/key_drv.o
+                0x0800554c       0x20 build/led_drv.o
+                0x0800554c                TurnOffLed
+ .text.LedTask  0x0800556c       0x38 build/led_drv.o
+                0x0800556c                LedTask
+ .text.KeyScan  0x080055a4      0x1b0 build/key_drv.o
  .text.GetKeyVal
-                0x08005740       0x1e build/key_drv.o
-                0x08005740                GetKeyVal
- *fill*         0x0800575e        0x2 
+                0x08005754       0x1e build/key_drv.o
+                0x08005754                GetKeyVal
+ *fill*         0x08005772        0x2 
  .text.TaskHandler
-                0x08005760       0x3c build/task.o
+                0x08005774       0x3c build/task.o
  .text.TaskScheduleCb
-                0x0800579c       0x54 build/task.o
- .text.AppInit  0x080057f0       0x10 build/task.o
+                0x080057b0       0x54 build/task.o
+ .text.AppInit  0x08005804       0x10 build/task.o
  .text.task_init
-                0x08005800       0xbc build/task.o
-                0x08005800                task_init
+                0x08005814       0xcc build/task.o
+                0x08005814                task_init
  .text.task_loop
-                0x080058bc       0x10 build/task.o
-                0x080058bc                task_loop
- .text.VrTask   0x080058cc      0x170 build/htmi_app.o
-                0x080058cc                VrTask
- .text.HmiTask  0x08005a3c       0xf8 build/htmi_app.o
-                0x08005a3c                HmiTask
+                0x080058e0       0x10 build/task.o
+                0x080058e0                task_loop
+ .text.VrTask   0x080058f0      0x170 build/htmi_app.o
+                0x080058f0                VrTask
+ .text.HmiTask  0x08005a60       0xf8 build/htmi_app.o
+                0x08005a60                HmiTask
  .text.GradXieLv
-                0x08005b34       0x3a build/motor_ctrl.o
-                0x08005b34                GradXieLv
- *fill*         0x08005b6e        0x2 
+                0x08005b58       0x3a build/motor_ctrl.o
+                0x08005b58                GradXieLv
+ *fill*         0x08005b92        0x2 
  .text.MotorRun
-                0x08005b70       0x40 build/motor_ctrl.o
-                0x08005b70                MotorRun
+                0x08005b94       0x40 build/motor_ctrl.o
+                0x08005b94                MotorRun
  .text.FocSvpwm
-                0x08005bb0       0x1c build/motor_ctrl.o
-                0x08005bb0                FocSvpwm
- .text.AxisDq   0x08005bcc       0x50 build/motor_ctrl.o
-                0x08005bcc                AxisDq
- *fill*         0x08005c1c        0x4 
+                0x08005bd4       0x1c build/motor_ctrl.o
+                0x08005bd4                FocSvpwm
+ .text.AxisDq   0x08005bf0       0x50 build/motor_ctrl.o
+                0x08005bf0                AxisDq
  .text.VariableClear
-                0x08005c20       0xe0 build/motor_ctrl.o
-                0x08005c20                VariableClear
+                0x08005c40       0xe0 build/motor_ctrl.o
+                0x08005c40                VariableClear
  .text.MotorStop
-                0x08005d00       0x24 build/motor_ctrl.o
-                0x08005d00                MotorStop
+                0x08005d20       0x24 build/motor_ctrl.o
+                0x08005d20                MotorStop
  .text.MotorModeSel
-                0x08005d24       0x70 build/motor_ctrl.o
-                0x08005d24                MotorModeSel
- .text.Sign     0x08005d94       0x1a build/motor_para.o
-                0x08005d94                Sign
- .text.my_abs   0x08005dae       0x12 build/motor_para.o
-                0x08005dae                my_abs
+                0x08005d44       0x70 build/motor_ctrl.o
+                0x08005d44                MotorModeSel
+ .text.Sign     0x08005db4       0x1a build/motor_para.o
+                0x08005db4                Sign
+ .text.my_abs   0x08005dce       0x12 build/motor_para.o
+                0x08005dce                my_abs
  .text.MotorInit
-                0x08005dc0       0x54 build/motor_para.o
-                0x08005dc0                MotorInit
+                0x08005de0       0x54 build/motor_para.o
+                0x08005de0                MotorInit
  .text.Limit_Sat
-                0x08005e14       0x28 build/pid.o
-                0x08005e14                Limit_Sat
+                0x08005e34       0x28 build/pid.o
+                0x08005e34                Limit_Sat
  .text.PiController
-                0x08005e3c       0x78 build/pid.o
-                0x08005e3c                PiController
+                0x08005e5c       0x78 build/pid.o
+                0x08005e5c                PiController
  .text.PiParaInit
-                0x08005eb4       0x84 build/pid.o
-                0x08005eb4                PiParaInit
+                0x08005ed4       0x84 build/pid.o
+                0x08005ed4                PiParaInit
  .text.PostionToZeroDouble
-                0x08005f38       0x5c build/sen.o
-                0x08005f38                PostionToZeroDouble
+                0x08005f58       0x5c build/sen.o
+                0x08005f58                PostionToZeroDouble
  .text.CurCloseloop
-                0x08005f94       0x58 build/sen.o
-                0x08005f94                CurCloseloop
+                0x08005fb4       0x58 build/sen.o
+                0x08005fb4                CurCloseloop
  .text.SpeedCloseloop
-                0x08005fec      0x120 build/sen.o
-                0x08005fec                SpeedCloseloop
+                0x0800600c      0x120 build/sen.o
+                0x0800600c                SpeedCloseloop
  .text.PosCloseloop
-                0x0800610c       0xa0 build/sen.o
-                0x0800610c                PosCloseloop
+                0x0800612c       0xa0 build/sen.o
+                0x0800612c                PosCloseloop
  .text.ParamIdent_IsFinitePositive
-                0x080061ac       0x38 build/param_ident.o
+                0x080061cc       0x38 build/param_ident.o
  .text.ParamIdent_IsFinite
-                0x080061e4       0x40 build/param_ident.o
+                0x08006204       0x40 build/param_ident.o
  .text.ParamIdent_ActualVoltage
-                0x08006224       0x18 build/param_ident.o
+                0x08006244       0x18 build/param_ident.o
  .text.ParamIdent_ResetAxisSamples
-                0x0800623c       0x2c build/param_ident.o
+                0x0800625c       0x2c build/param_ident.o
  .text.ParamIdent_RampReference
-                0x08006268       0x54 build/param_ident.o
+                0x08006288       0x54 build/param_ident.o
  .text.ParamIdent_CalculateInductance
-                0x080062bc       0xc0 build/param_ident.o
+                0x080062dc       0xc0 build/param_ident.o
  .text.ParamIdent_ApplyVoltage
-                0x0800637c       0x68 build/param_ident.o
+                0x0800639c       0x68 build/param_ident.o
  .text.ParamIdent_RunAxisExcitation
-                0x080063e4      0x1b4 build/param_ident.o
+                0x08006404      0x1b4 build/param_ident.o
  .text.ParamIdent_ApplyCurrent
-                0x08006598       0x54 build/param_ident.o
+                0x080065b8       0x54 build/param_ident.o
  .text.ParamIdent_Finish
-                0x080065ec       0x78 build/param_ident.o
+                0x0800660c       0x78 build/param_ident.o
  .text.ParamIdent_Reset
-                0x08006664       0x78 build/param_ident.o
-                0x08006664                ParamIdent_Reset
+                0x08006684       0x78 build/param_ident.o
+                0x08006684                ParamIdent_Reset
  .text.ParamIdent_IsRunning
-                0x080066dc       0x14 build/param_ident.o
-                0x080066dc                ParamIdent_IsRunning
+                0x080066fc       0x14 build/param_ident.o
+                0x080066fc                ParamIdent_IsRunning
  .text.ParamIdent_Start
-                0x080066f0       0x64 build/param_ident.o
-                0x080066f0                ParamIdent_Start
+                0x08006710       0x64 build/param_ident.o
+                0x08006710                ParamIdent_Start
  .text.ParamIdent_MonitorModeExit
-                0x08006754       0x44 build/param_ident.o
-                0x08006754                ParamIdent_MonitorModeExit
+                0x08006774       0x44 build/param_ident.o
+                0x08006774                ParamIdent_MonitorModeExit
  .text.ParamIdent_Run20kHz
-                0x08006798      0x4e8 build/param_ident.o
-                0x08006798                ParamIdent_Run20kHz
+                0x080067b8      0x4e8 build/param_ident.o
+                0x080067b8                ParamIdent_Run20kHz
  .text.ParamIdent_PolePairsTask
-                0x08006c80      0x1a0 build/param_ident.o
-                0x08006c80                ParamIdent_PolePairsTask
+                0x08006ca0      0x1a0 build/param_ident.o
+                0x08006ca0                ParamIdent_PolePairsTask
  .text.FaultCheck
-                0x08006e20      0x300 build/fault.o
-                0x08006e20                FaultCheck
+                0x08006e40      0x300 build/fault.o
+                0x08006e40                FaultCheck
  .text.ClarkeCale
-                0x08007120       0x30 build/foc.o
-                0x08007120                ClarkeCale
+                0x08007140       0x30 build/foc.o
+                0x08007140                ClarkeCale
  .text.ParkCale
-                0x08007150       0x5e build/foc.o
-                0x08007150                ParkCale
+                0x08007170       0x5e build/foc.o
+                0x08007170                ParkCale
  .text.IPARK_Cale
-                0x080071ae       0x5e build/foc.o
-                0x080071ae                IPARK_Cale
+                0x080071ce       0x5e build/foc.o
+                0x080071ce                IPARK_Cale
  .text.SvpwmCal
-                0x0800720c      0x240 build/foc.o
-                0x0800720c                SvpwmCal
+                0x0800722c      0x240 build/foc.o
+                0x0800722c                SvpwmCal
  .text.Reset_Handler
-                0x0800744c       0x50 build/startup_stm32f407xx.o
-                0x0800744c                Reset_Handler
+                0x0800746c       0x50 build/startup_stm32f407xx.o
+                0x0800746c                Reset_Handler
  .text.Default_Handler
-                0x0800749c        0x2 build/startup_stm32f407xx.o
-                0x0800749c                RTC_Alarm_IRQHandler
-                0x0800749c                HASH_RNG_IRQHandler
-                0x0800749c                EXTI2_IRQHandler
-                0x0800749c                TIM8_CC_IRQHandler
-                0x0800749c                TIM1_CC_IRQHandler
-                0x0800749c                DMA2_Stream5_IRQHandler
-                0x0800749c                DMA1_Stream5_IRQHandler
-                0x0800749c                PVD_IRQHandler
-                0x0800749c                SDIO_IRQHandler
-                0x0800749c                TAMP_STAMP_IRQHandler
-                0x0800749c                CAN2_RX1_IRQHandler
-                0x0800749c                EXTI3_IRQHandler
-                0x0800749c                TIM8_TRG_COM_TIM14_IRQHandler
-                0x0800749c                TIM8_UP_TIM13_IRQHandler
-                0x0800749c                I2C3_ER_IRQHandler
-                0x0800749c                EXTI0_IRQHandler
-                0x0800749c                I2C2_EV_IRQHandler
-                0x0800749c                DMA1_Stream2_IRQHandler
-                0x0800749c                CAN1_RX0_IRQHandler
-                0x0800749c                FPU_IRQHandler
-                0x0800749c                OTG_HS_WKUP_IRQHandler
-                0x0800749c                CAN2_SCE_IRQHandler
-                0x0800749c                SPI1_IRQHandler
-                0x0800749c                TIM6_DAC_IRQHandler
-                0x0800749c                TIM1_BRK_TIM9_IRQHandler
-                0x0800749c                DCMI_IRQHandler
-                0x0800749c                CAN2_RX0_IRQHandler
-                0x0800749c                DMA2_Stream3_IRQHandler
-                0x0800749c                USART6_IRQHandler
-                0x0800749c                USART3_IRQHandler
-                0x0800749c                CRYP_IRQHandler
-                0x0800749c                CAN1_RX1_IRQHandler
-                0x0800749c                UART5_IRQHandler
-                0x0800749c                I2C1_EV_IRQHandler
-                0x0800749c                DMA1_Stream6_IRQHandler
-                0x0800749c                DMA1_Stream1_IRQHandler
-                0x0800749c                UART4_IRQHandler
-                0x0800749c                TIM3_IRQHandler
-                0x0800749c                RCC_IRQHandler
-                0x0800749c                TIM8_BRK_TIM12_IRQHandler
-                0x0800749c                Default_Handler
-                0x0800749c                EXTI15_10_IRQHandler
-                0x0800749c                DMA1_Stream7_IRQHandler
-                0x0800749c                TIM7_IRQHandler
-                0x0800749c                CAN2_TX_IRQHandler
-                0x0800749c                TIM5_IRQHandler
-                0x0800749c                I2C3_EV_IRQHandler
-                0x0800749c                EXTI9_5_IRQHandler
-                0x0800749c                RTC_WKUP_IRQHandler
-                0x0800749c                ETH_WKUP_IRQHandler
-                0x0800749c                SPI2_IRQHandler
-                0x0800749c                OTG_HS_EP1_IN_IRQHandler
-                0x0800749c                DMA1_Stream0_IRQHandler
-                0x0800749c                CAN1_TX_IRQHandler
-                0x0800749c                EXTI4_IRQHandler
-                0x0800749c                FSMC_IRQHandler
-                0x0800749c                ETH_IRQHandler
-                0x0800749c                OTG_HS_EP1_OUT_IRQHandler
-                0x0800749c                WWDG_IRQHandler
-                0x0800749c                TIM2_IRQHandler
-                0x0800749c                OTG_FS_WKUP_IRQHandler
-                0x0800749c                TIM1_TRG_COM_TIM11_IRQHandler
-                0x0800749c                OTG_HS_IRQHandler
-                0x0800749c                EXTI1_IRQHandler
-                0x0800749c                USART2_IRQHandler
-                0x0800749c                I2C2_ER_IRQHandler
-                0x0800749c                DMA2_Stream1_IRQHandler
-                0x0800749c                CAN1_SCE_IRQHandler
-                0x0800749c                FLASH_IRQHandler
-                0x0800749c                DMA2_Stream4_IRQHandler
-                0x0800749c                OTG_FS_IRQHandler
-                0x0800749c                SPI3_IRQHandler
-                0x0800749c                DMA1_Stream4_IRQHandler
-                0x0800749c                I2C1_ER_IRQHandler
-                0x0800749c                DMA2_Stream6_IRQHandler
-                0x0800749c                DMA1_Stream3_IRQHandler
- .text.__cvt    0x0800749e       0xca C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-nano-vfprintf_float.o)
-                0x0800749e                __cvt
+                0x080074bc        0x2 build/startup_stm32f407xx.o
+                0x080074bc                RTC_Alarm_IRQHandler
+                0x080074bc                HASH_RNG_IRQHandler
+                0x080074bc                EXTI2_IRQHandler
+                0x080074bc                TIM8_CC_IRQHandler
+                0x080074bc                TIM1_CC_IRQHandler
+                0x080074bc                DMA2_Stream5_IRQHandler
+                0x080074bc                DMA1_Stream5_IRQHandler
+                0x080074bc                PVD_IRQHandler
+                0x080074bc                SDIO_IRQHandler
+                0x080074bc                TAMP_STAMP_IRQHandler
+                0x080074bc                CAN2_RX1_IRQHandler
+                0x080074bc                EXTI3_IRQHandler
+                0x080074bc                TIM8_TRG_COM_TIM14_IRQHandler
+                0x080074bc                TIM8_UP_TIM13_IRQHandler
+                0x080074bc                I2C3_ER_IRQHandler
+                0x080074bc                EXTI0_IRQHandler
+                0x080074bc                I2C2_EV_IRQHandler
+                0x080074bc                DMA1_Stream2_IRQHandler
+                0x080074bc                CAN1_RX0_IRQHandler
+                0x080074bc                FPU_IRQHandler
+                0x080074bc                OTG_HS_WKUP_IRQHandler
+                0x080074bc                CAN2_SCE_IRQHandler
+                0x080074bc                SPI1_IRQHandler
+                0x080074bc                TIM6_DAC_IRQHandler
+                0x080074bc                TIM1_BRK_TIM9_IRQHandler
+                0x080074bc                DCMI_IRQHandler
+                0x080074bc                CAN2_RX0_IRQHandler
+                0x080074bc                DMA2_Stream3_IRQHandler
+                0x080074bc                USART6_IRQHandler
+                0x080074bc                USART3_IRQHandler
+                0x080074bc                CRYP_IRQHandler
+                0x080074bc                CAN1_RX1_IRQHandler
+                0x080074bc                UART5_IRQHandler
+                0x080074bc                I2C1_EV_IRQHandler
+                0x080074bc                DMA1_Stream6_IRQHandler
+                0x080074bc                DMA1_Stream1_IRQHandler
+                0x080074bc                UART4_IRQHandler
+                0x080074bc                TIM3_IRQHandler
+                0x080074bc                RCC_IRQHandler
+                0x080074bc                TIM8_BRK_TIM12_IRQHandler
+                0x080074bc                Default_Handler
+                0x080074bc                EXTI15_10_IRQHandler
+                0x080074bc                DMA1_Stream7_IRQHandler
+                0x080074bc                TIM7_IRQHandler
+                0x080074bc                CAN2_TX_IRQHandler
+                0x080074bc                TIM5_IRQHandler
+                0x080074bc                I2C3_EV_IRQHandler
+                0x080074bc                EXTI9_5_IRQHandler
+                0x080074bc                RTC_WKUP_IRQHandler
+                0x080074bc                ETH_WKUP_IRQHandler
+                0x080074bc                SPI2_IRQHandler
+                0x080074bc                OTG_HS_EP1_IN_IRQHandler
+                0x080074bc                DMA1_Stream0_IRQHandler
+                0x080074bc                CAN1_TX_IRQHandler
+                0x080074bc                EXTI4_IRQHandler
+                0x080074bc                FSMC_IRQHandler
+                0x080074bc                ETH_IRQHandler
+                0x080074bc                OTG_HS_EP1_OUT_IRQHandler
+                0x080074bc                WWDG_IRQHandler
+                0x080074bc                TIM2_IRQHandler
+                0x080074bc                OTG_FS_WKUP_IRQHandler
+                0x080074bc                TIM1_TRG_COM_TIM11_IRQHandler
+                0x080074bc                OTG_HS_IRQHandler
+                0x080074bc                EXTI1_IRQHandler
+                0x080074bc                USART2_IRQHandler
+                0x080074bc                I2C2_ER_IRQHandler
+                0x080074bc                DMA2_Stream1_IRQHandler
+                0x080074bc                CAN1_SCE_IRQHandler
+                0x080074bc                FLASH_IRQHandler
+                0x080074bc                DMA2_Stream4_IRQHandler
+                0x080074bc                OTG_FS_IRQHandler
+                0x080074bc                SPI3_IRQHandler
+                0x080074bc                DMA1_Stream4_IRQHandler
+                0x080074bc                I2C1_ER_IRQHandler
+                0x080074bc                DMA2_Stream6_IRQHandler
+                0x080074bc                DMA1_Stream3_IRQHandler
+ .text.__cvt    0x080074be       0xca C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-nano-vfprintf_float.o)
+                0x080074be                __cvt
  .text.__exponent
-                0x08007568       0x74 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-nano-vfprintf_float.o)
-                0x08007568                __exponent
+                0x08007588       0x74 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-nano-vfprintf_float.o)
+                0x08007588                __exponent
  .text._printf_float
-                0x080075dc      0x450 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-nano-vfprintf_float.o)
-                0x080075dc                _printf_float
+                0x080075fc      0x450 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-nano-vfprintf_float.o)
+                0x080075fc                _printf_float
  .text._printf_common
-                0x08007a2c       0xda C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-nano-vfprintf_i.o)
-                0x08007a2c                _printf_common
- *fill*         0x08007b06        0x2 
+                0x08007a4c       0xda C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-nano-vfprintf_i.o)
+                0x08007a4c                _printf_common
+ *fill*         0x08007b26        0x2 
  .text._printf_i
-                0x08007b08      0x24c C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-nano-vfprintf_i.o)
-                0x08007b08                _printf_i
- .text.std      0x08007d54       0x6c C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-findfp.o)
+                0x08007b28      0x24c C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-nano-vfprintf_i.o)
+                0x08007b28                _printf_i
+ .text.std      0x08007d74       0x6c C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-findfp.o)
  .text.stdio_exit_handler
-                0x08007dc0       0x18 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-findfp.o)
+                0x08007de0       0x18 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-findfp.o)
  .text.cleanup_stdio
-                0x08007dd8       0x40 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-findfp.o)
+                0x08007df8       0x40 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-findfp.o)
  .text.global_stdio_init.part.0
-                0x08007e18       0x40 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-findfp.o)
+                0x08007e38       0x40 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-findfp.o)
  .text.__sfp_lock_acquire
-                0x08007e58        0xc C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-findfp.o)
-                0x08007e58                __sfp_lock_acquire
+                0x08007e78        0xc C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-findfp.o)
+                0x08007e78                __sfp_lock_acquire
  .text.__sfp_lock_release
-                0x08007e64        0xc C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-findfp.o)
-                0x08007e64                __sfp_lock_release
- .text.__sinit  0x08007e70       0x30 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-findfp.o)
-                0x08007e70                __sinit
+                0x08007e84        0xc C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-findfp.o)
+                0x08007e84                __sfp_lock_release
+ .text.__sinit  0x08007e90       0x30 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-findfp.o)
+                0x08007e90                __sinit
  .text._fwalk_sglue
-                0x08007ea0       0x3c C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-fwalk.o)
-                0x08007ea0                _fwalk_sglue
- .text.__sread  0x08007edc       0x22 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-stdio.o)
-                0x08007edc                __sread
+                0x08007ec0       0x3c C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-fwalk.o)
+                0x08007ec0                _fwalk_sglue
+ .text.__sread  0x08007efc       0x22 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-stdio.o)
+                0x08007efc                __sread
  .text.__swrite
-                0x08007efe       0x38 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-stdio.o)
-                0x08007efe                __swrite
- .text.__sseek  0x08007f36       0x26 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-stdio.o)
-                0x08007f36                __sseek
+                0x08007f1e       0x38 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-stdio.o)
+                0x08007f1e                __swrite
+ .text.__sseek  0x08007f56       0x26 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-stdio.o)
+                0x08007f56                __sseek
  .text.__sclose
-                0x08007f5c        0x8 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-stdio.o)
-                0x08007f5c                __sclose
- .text.memset   0x08007f64       0x10 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-memset.o)
-                0x08007f64                memset
+                0x08007f7c        0x8 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-stdio.o)
+                0x08007f7c                __sclose
+ .text.memset   0x08007f84       0x10 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-memset.o)
+                0x08007f84                memset
  .text._localeconv_r
-                0x08007f74        0x8 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-localeconv.o)
-                0x08007f74                _localeconv_r
+                0x08007f94        0x8 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-localeconv.o)
+                0x08007f94                _localeconv_r
  .text._close_r
-                0x08007f7c       0x20 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-closer.o)
-                0x08007f7c                _close_r
+                0x08007f9c       0x20 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-closer.o)
+                0x08007f9c                _close_r
  .text._lseek_r
-                0x08007f9c       0x24 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-lseekr.o)
-                0x08007f9c                _lseek_r
- .text._read_r  0x08007fc0       0x24 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-readr.o)
-                0x08007fc0                _read_r
+                0x08007fbc       0x24 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-lseekr.o)
+                0x08007fbc                _lseek_r
+ .text._read_r  0x08007fe0       0x24 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-readr.o)
+                0x08007fe0                _read_r
  .text._write_r
-                0x08007fe4       0x24 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-writer.o)
-                0x08007fe4                _write_r
- .text.__errno  0x08008008        0xc C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-errno.o)
-                0x08008008                __errno
+                0x08008004       0x24 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-writer.o)
+                0x08008004                _write_r
+ .text.__errno  0x08008028        0xc C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-errno.o)
+                0x08008028                __errno
  .text.__libc_init_array
-                0x08008014       0x48 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-init.o)
-                0x08008014                __libc_init_array
+                0x08008034       0x48 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-init.o)
+                0x08008034                __libc_init_array
  .text.__retarget_lock_init_recursive
-                0x0800805c        0x2 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-lock.o)
-                0x0800805c                __retarget_lock_init_recursive
+                0x0800807c        0x2 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-lock.o)
+                0x0800807c                __retarget_lock_init_recursive
  .text.__retarget_lock_acquire_recursive
-                0x0800805e        0x2 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-lock.o)
-                0x0800805e                __retarget_lock_acquire_recursive
+                0x0800807e        0x2 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-lock.o)
+                0x0800807e                __retarget_lock_acquire_recursive
  .text.__retarget_lock_release_recursive
-                0x08008060        0x2 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-lock.o)
-                0x08008060                __retarget_lock_release_recursive
- .text.quorem   0x08008062      0x110 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-dtoa.o)
- *fill*         0x08008172        0x6 
- .text._dtoa_r  0x08008178      0xbb8 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-dtoa.o)
-                0x08008178                _dtoa_r
- .text._free_r  0x08008d30       0x94 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-freer.o)
-                0x08008d30                _free_r
- .text.malloc   0x08008dc4       0x10 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-malloc.o)
-                0x08008dc4                malloc
+                0x08008080        0x2 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-lock.o)
+                0x08008080                __retarget_lock_release_recursive
+ .text.quorem   0x08008082      0x110 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-dtoa.o)
+ *fill*         0x08008192        0x6 
+ .text._dtoa_r  0x08008198      0xbb8 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-dtoa.o)
+                0x08008198                _dtoa_r
+ .text._free_r  0x08008d50       0x94 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-freer.o)
+                0x08008d50                _free_r
+ .text.malloc   0x08008de4       0x10 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-malloc.o)
+                0x08008de4                malloc
  .text.sbrk_aligned
-                0x08008dd4       0x44 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-mallocr.o)
+                0x08008df4       0x44 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-mallocr.o)
  .text._malloc_r
-                0x08008e18      0x100 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-mallocr.o)
-                0x08008e18                _malloc_r
+                0x08008e38      0x100 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-mallocr.o)
+                0x08008e38                _malloc_r
  .text.__malloc_lock
-                0x08008f18        0xc C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-mlock.o)
-                0x08008f18                __malloc_lock
+                0x08008f38        0xc C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-mlock.o)
+                0x08008f38                __malloc_lock
  .text.__malloc_unlock
-                0x08008f24        0xc C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-mlock.o)
-                0x08008f24                __malloc_unlock
- .text._Balloc  0x08008f30       0x7c C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-mprec.o)
-                0x08008f30                _Balloc
- .text._Bfree   0x08008fac       0x44 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-mprec.o)
-                0x08008fac                _Bfree
+                0x08008f44        0xc C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-mlock.o)
+                0x08008f44                __malloc_unlock
+ .text._Balloc  0x08008f50       0x7c C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-mprec.o)
+                0x08008f50                _Balloc
+ .text._Bfree   0x08008fcc       0x44 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-mprec.o)
+                0x08008fcc                _Bfree
  .text.__multadd
-                0x08008ff0       0x8c C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-mprec.o)
-                0x08008ff0                __multadd
+                0x08009010       0x8c C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-mprec.o)
+                0x08009010                __multadd
  .text.__hi0bits
-                0x0800907c       0x3e C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-mprec.o)
-                0x0800907c                __hi0bits
+                0x0800909c       0x3e C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-mprec.o)
+                0x0800909c                __hi0bits
  .text.__lo0bits
-                0x080090ba       0x5a C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-mprec.o)
-                0x080090ba                __lo0bits
- .text.__i2b    0x08009114       0x2c C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-mprec.o)
-                0x08009114                __i2b
+                0x080090da       0x5a C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-mprec.o)
+                0x080090da                __lo0bits
+ .text.__i2b    0x08009134       0x2c C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-mprec.o)
+                0x08009134                __i2b
  .text.__multiply
-                0x08009140      0x154 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-mprec.o)
-                0x08009140                __multiply
+                0x08009160      0x154 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-mprec.o)
+                0x08009160                __multiply
  .text.__pow5mult
-                0x08009294       0xb8 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-mprec.o)
-                0x08009294                __pow5mult
+                0x080092b4       0xb8 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-mprec.o)
+                0x080092b4                __pow5mult
  .text.__lshift
-                0x0800934c       0xdc C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-mprec.o)
-                0x0800934c                __lshift
- .text.__mcmp   0x08009428       0x36 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-mprec.o)
-                0x08009428                __mcmp
- *fill*         0x0800945e        0x2 
- .text.__mdiff  0x08009460      0x130 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-mprec.o)
-                0x08009460                __mdiff
- .text.__d2b    0x08009590       0xb0 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-mprec.o)
-                0x08009590                __d2b
+                0x0800936c       0xdc C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-mprec.o)
+                0x0800936c                __lshift
+ .text.__mcmp   0x08009448       0x36 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-mprec.o)
+                0x08009448                __mcmp
+ *fill*         0x0800947e        0x2 
+ .text.__mdiff  0x08009480      0x130 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-mprec.o)
+                0x08009480                __mdiff
+ .text.__d2b    0x080095b0       0xb0 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-mprec.o)
+                0x080095b0                __d2b
  .text.__sflush_r
-                0x08009640      0x104 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-fflush.o)
-                0x08009640                __sflush_r
+                0x08009660      0x104 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-fflush.o)
+                0x08009660                __sflush_r
  .text._fflush_r
-                0x08009744       0x50 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-fflush.o)
-                0x08009744                _fflush_r
- .text._sbrk_r  0x08009794       0x20 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-sbrkr.o)
-                0x08009794                _sbrk_r
- .text.memcpy   0x080097b4       0x1c C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-memcpy-stub.o)
-                0x080097b4                memcpy
+                0x08009764       0x50 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-fflush.o)
+                0x08009764                _fflush_r
+ .text._sbrk_r  0x080097b4       0x20 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-sbrkr.o)
+                0x080097b4                _sbrk_r
+ .text.memcpy   0x080097d4       0x1c C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-memcpy-stub.o)
+                0x080097d4                memcpy
  .text.__assert_func
-                0x080097d0       0x3c C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-assert.o)
-                0x080097d0                __assert_func
+                0x080097f0       0x3c C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-assert.o)
+                0x080097f0                __assert_func
  .text._calloc_r
-                0x0800980c       0x28 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-callocr.o)
-                0x0800980c                _calloc_r
+                0x0800982c       0x28 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-callocr.o)
+                0x0800982c                _calloc_r
  .text.__ascii_mbtowc
-                0x08009834       0x24 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-mbtowc_r.o)
-                0x08009834                __ascii_mbtowc
+                0x08009854       0x24 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-mbtowc_r.o)
+                0x08009854                __ascii_mbtowc
  .text.__ascii_wctomb
-                0x08009858       0x1a C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-wctomb_r.o)
-                0x08009858                __ascii_wctomb
- *fill*         0x08009872        0x2 
- .text.fprintf  0x08009874       0x24 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-fprintf.o)
-                0x08009874                fiprintf
-                0x08009874                fprintf
- .text.abort    0x08009898        0xe C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-abort.o)
-                0x08009898                abort
+                0x08009878       0x1a C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-wctomb_r.o)
+                0x08009878                __ascii_wctomb
+ *fill*         0x08009892        0x2 
+ .text.fprintf  0x08009894       0x24 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-fprintf.o)
+                0x08009894                fiprintf
+                0x08009894                fprintf
+ .text.abort    0x080098b8        0xe C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-abort.o)
+                0x080098b8                abort
  .text.__sfputc_r
-                0x080098a6       0x2e C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-nano-vfprintf.o)
+                0x080098c6       0x2e C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-nano-vfprintf.o)
  .text.__sfputs_r
-                0x080098d4       0x24 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-nano-vfprintf.o)
-                0x080098d4                __sfputs_r
+                0x080098f4       0x24 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-nano-vfprintf.o)
+                0x080098f4                __sfputs_r
  .text._vfprintf_r
-                0x080098f8      0x228 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-nano-vfprintf.o)
-                0x080098f8                _vfprintf_r
-                0x080098f8                _vfiprintf_r
+                0x08009918      0x228 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-nano-vfprintf.o)
+                0x08009918                _vfprintf_r
+                0x08009918                _vfiprintf_r
  .text.__swbuf_r
-                0x08009b20       0x7c C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-wbuf.o)
-                0x08009b20                __swbuf_r
+                0x08009b40       0x7c C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-wbuf.o)
+                0x08009b40                __swbuf_r
  .text.__swsetup_r
-                0x08009b9c       0xa8 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-wsetup.o)
-                0x08009b9c                __swsetup_r
+                0x08009bbc       0xa8 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-wsetup.o)
+                0x08009bbc                __swsetup_r
  .text._raise_r
-                0x08009c44       0x50 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-signal.o)
-                0x08009c44                _raise_r
- .text.raise    0x08009c94       0x10 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-signal.o)
-                0x08009c94                raise
- .text._kill_r  0x08009ca4       0x24 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-signalr.o)
-                0x08009ca4                _kill_r
+                0x08009c64       0x50 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-signal.o)
+                0x08009c64                _raise_r
+ .text.raise    0x08009cb4       0x10 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-signal.o)
+                0x08009cb4                raise
+ .text._kill_r  0x08009cc4       0x24 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-signalr.o)
+                0x08009cc4                _kill_r
  .text._getpid_r
-                0x08009cc8        0x4 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-signalr.o)
-                0x08009cc8                _getpid_r
+                0x08009ce8        0x4 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-signalr.o)
+                0x08009ce8                _getpid_r
  .text.__swhatbuf_r
-                0x08009ccc       0x48 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-makebuf.o)
-                0x08009ccc                __swhatbuf_r
+                0x08009cec       0x48 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-makebuf.o)
+                0x08009cec                __swhatbuf_r
  .text.__smakebuf_r
-                0x08009d14       0x72 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-makebuf.o)
-                0x08009d14                __smakebuf_r
- *fill*         0x08009d86        0x2 
+                0x08009d34       0x72 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-makebuf.o)
+                0x08009d34                __smakebuf_r
+ *fill*         0x08009da6        0x2 
  .text._fstat_r
-                0x08009d88       0x24 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-fstatr.o)
-                0x08009d88                _fstat_r
+                0x08009da8       0x24 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-fstatr.o)
+                0x08009da8                _fstat_r
  .text._isatty_r
-                0x08009dac       0x20 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-isattyr.o)
-                0x08009dac                _isatty_r
- .text.fmaxf    0x08009dcc       0x50 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_fmax.o)
-                0x08009dcc                fmaxf
+                0x08009dcc       0x20 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-isattyr.o)
+                0x08009dcc                _isatty_r
+ .text.fmaxf    0x08009dec       0x50 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_fmax.o)
+                0x08009dec                fmaxf
  .text.__fpclassifyf
-                0x08009e1c       0x38 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_fpclassify.o)
-                0x08009e1c                __fpclassifyf
+                0x08009e3c       0x38 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_fpclassify.o)
+                0x08009e3c                __fpclassifyf
  *(.glue_7)
- .glue_7        0x08009e54        0x0 linker stubs
+ .glue_7        0x08009e74        0x0 linker stubs
  *(.glue_7t)
- .glue_7t       0x08009e54        0x0 linker stubs
+ .glue_7t       0x08009e74        0x0 linker stubs
  *(.eh_frame)
- .eh_frame      0x08009e54        0x0 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+ .eh_frame      0x08009e74        0x0 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtbegin.o
  *(.init)
- .init          0x08009e54        0x4 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crti.o
-                0x08009e54                _init
- .init          0x08009e58        0x8 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtn.o
+ .init          0x08009e74        0x4 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crti.o
+                0x08009e74                _init
+ .init          0x08009e78        0x8 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtn.o
  *(.fini)
- .fini          0x08009e60        0x4 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crti.o
-                0x08009e60                _fini
- .fini          0x08009e64        0x8 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtn.o
-                0x08009e6c                        . = ALIGN (0x4)
-                0x08009e6c                        _etext = .
+ .fini          0x08009e80        0x4 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crti.o
+                0x08009e80                _fini
+ .fini          0x08009e84        0x8 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtn.o
+                0x08009e8c                        . = ALIGN (0x4)
+                0x08009e8c                        _etext = .
 
-.vfp11_veneer   0x08009e6c        0x0
- .vfp11_veneer  0x08009e6c        0x0 linker stubs
+.vfp11_veneer   0x08009e8c        0x0
+ .vfp11_veneer  0x08009e8c        0x0 linker stubs
 
-.v4_bx          0x08009e6c        0x0
- .v4_bx         0x08009e6c        0x0 linker stubs
+.v4_bx          0x08009e8c        0x0
+ .v4_bx         0x08009e8c        0x0 linker stubs
 
-.iplt           0x08009e6c        0x0
- .iplt          0x08009e6c        0x0 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+.iplt           0x08009e8c        0x0
+ .iplt          0x08009e8c        0x0 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtbegin.o
 
-.rodata         0x08009e70      0xbdc
-                0x08009e70                        . = ALIGN (0x4)
+.rodata         0x08009e90      0xbdc
+                0x08009e90                        . = ALIGN (0x4)
  *(.rodata)
  *(.rodata*)
  .rodata.flagBitshiftOffset.0
-                0x08009e70        0x8 build/stm32f4xx_hal_dma.o
+                0x08009e90        0x8 build/stm32f4xx_hal_dma.o
  .rodata.APBPrescTable
-                0x08009e78        0x8 build/system_stm32f4xx.o
-                0x08009e78                APBPrescTable
+                0x08009e98        0x8 build/system_stm32f4xx.o
+                0x08009e98                APBPrescTable
  .rodata.AHBPrescTable
-                0x08009e80       0x10 build/system_stm32f4xx.o
-                0x08009e80                AHBPrescTable
+                0x08009ea0       0x10 build/system_stm32f4xx.o
+                0x08009ea0                AHBPrescTable
  .rodata.sinTable_f32
-                0x08009e90      0x804 build/arm_common_tables.o
-                0x08009e90                sinTable_f32
+                0x08009eb0      0x804 build/arm_common_tables.o
+                0x08009eb0                sinTable_f32
  .rodata.g_gpioList
-                0x0800a694       0x18 build/led_drv.o
+                0x0800a6b4       0x18 build/led_drv.o
  .rodata.g_gpioList
-                0x0800a6ac       0x20 build/key_drv.o
+                0x0800a6cc       0x20 build/key_drv.o
  .rodata.g_paramIdentRsCurrent
-                0x0800a6cc        0xc build/param_ident.o
+                0x0800a6ec        0xc build/param_ident.o
  .rodata._printf_float.str1.1
-                0x0800a6d8      0x171 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-nano-vfprintf_float.o)
+                0x0800a6f8      0x171 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-nano-vfprintf_float.o)
                                  0x12 (size before relaxing)
  .rodata._printf_i.str1.1
-                0x0800a849       0x22 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-nano-vfprintf_i.o)
+                0x0800a869       0x22 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-nano-vfprintf_i.o)
  .rodata._dtoa_r.str1.1
-                0x0800a849       0x8f C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-dtoa.o)
+                0x0800a869       0x8f C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-dtoa.o)
  .rodata._Balloc.str1.1
-                0x0800a849       0x70 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-mprec.o)
+                0x0800a869       0x70 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-mprec.o)
  .rodata.__multadd.str1.1
-                0x0800a849       0x11 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-mprec.o)
- *fill*         0x0800a849        0x3 
- .rodata.p05.0  0x0800a84c        0xc C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-mprec.o)
+                0x0800a869       0x11 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-mprec.o)
+ *fill*         0x0800a869        0x3 
+ .rodata.p05.0  0x0800a86c        0xc C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-mprec.o)
  .rodata.__mprec_bigtens
-                0x0800a858       0x28 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-mprec.o)
-                0x0800a858                __mprec_bigtens
+                0x0800a878       0x28 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-mprec.o)
+                0x0800a878                __mprec_bigtens
  .rodata.__mprec_tens
-                0x0800a880       0xc8 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-mprec.o)
-                0x0800a880                __mprec_tens
+                0x0800a8a0       0xc8 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-mprec.o)
+                0x0800a8a0                __mprec_tens
  .rodata._setlocale_r.str1.1
-                0x0800a948        0x9 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-locale.o)
+                0x0800a968        0x9 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-locale.o)
  .rodata.str1.1
-                0x0800a948        0x2 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-locale.o)
+                0x0800a968        0x2 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-locale.o)
  .rodata.__assert_func.str1.1
-                0x0800a948       0x3d C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-assert.o)
+                0x0800a968       0x3d C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-assert.o)
  .rodata._ctype_
-                0x0800a948      0x101 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-ctype_.o)
-                0x0800a948                _ctype_
+                0x0800a968      0x101 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-ctype_.o)
+                0x0800a968                _ctype_
  .rodata._vfprintf_r.str1.1
-                0x0800aa49       0x11 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-nano-vfprintf.o)
-                0x0800aa5c                        . = ALIGN (0x4)
- *fill*         0x0800aa49        0x3 
+                0x0800aa69       0x11 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-nano-vfprintf.o)
+                0x0800aa7c                        . = ALIGN (0x4)
+ *fill*         0x0800aa69        0x3 
 
-.ARM.extab      0x0800aa4c        0x0
-                0x0800aa4c                        . = ALIGN (0x4)
+.ARM.extab      0x0800aa6c        0x0
+                0x0800aa6c                        . = ALIGN (0x4)
  *(.ARM.extab* .gnu.linkonce.armextab.*)
-                0x0800aa4c                        . = ALIGN (0x4)
+                0x0800aa6c                        . = ALIGN (0x4)
 
-.ARM            0x0800aa4c        0x8
-                0x0800aa4c                        . = ALIGN (0x4)
-                0x0800aa4c                        __exidx_start = .
+.ARM            0x0800aa6c        0x8
+                0x0800aa6c                        . = ALIGN (0x4)
+                0x0800aa6c                        __exidx_start = .
  *(.ARM.exidx*)
- .ARM.exidx     0x0800aa4c        0x8 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-memchr.o)
- .ARM.exidx     0x0800aa54        0x0 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-strlen.o)
+ .ARM.exidx     0x0800aa6c        0x8 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-memchr.o)
+ .ARM.exidx     0x0800aa74        0x0 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-strlen.o)
                                   0x8 (size before relaxing)
- .ARM.exidx     0x0800aa54        0x0 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard\libgcc.a(_udivmoddi4.o)
+ .ARM.exidx     0x0800aa74        0x0 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard\libgcc.a(_udivmoddi4.o)
                                   0x8 (size before relaxing)
-                0x0800aa54                        __exidx_end = .
-                0x0800aa54                        . = ALIGN (0x4)
+                0x0800aa74                        __exidx_end = .
+                0x0800aa74                        . = ALIGN (0x4)
 
-.preinit_array  0x0800aa54        0x0
-                0x0800aa54                        . = ALIGN (0x4)
-                0x0800aa54                        PROVIDE (__preinit_array_start = .)
+.preinit_array  0x0800aa74        0x0
+                0x0800aa74                        . = ALIGN (0x4)
+                0x0800aa74                        PROVIDE (__preinit_array_start = .)
  *(.preinit_array*)
-                0x0800aa54                        PROVIDE (__preinit_array_end = .)
-                0x0800aa54                        . = ALIGN (0x4)
+                0x0800aa74                        PROVIDE (__preinit_array_end = .)
+                0x0800aa74                        . = ALIGN (0x4)
 
-.init_array     0x0800aa54        0x4
-                0x0800aa54                        . = ALIGN (0x4)
-                0x0800aa54                        PROVIDE (__init_array_start = .)
+.init_array     0x0800aa74        0x4
+                0x0800aa74                        . = ALIGN (0x4)
+                0x0800aa74                        PROVIDE (__init_array_start = .)
  *(SORT_BY_NAME(.init_array.*))
  *(.init_array*)
- .init_array    0x0800aa54        0x4 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtbegin.o
-                0x0800aa58                        PROVIDE (__init_array_end = .)
-                0x0800aa58                        . = ALIGN (0x4)
+ .init_array    0x0800aa74        0x4 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+                0x0800aa78                        PROVIDE (__init_array_end = .)
+                0x0800aa78                        . = ALIGN (0x4)
 
-.fini_array     0x0800aa58        0x4
-                0x0800aa58                        . = ALIGN (0x4)
+.fini_array     0x0800aa78        0x4
+                0x0800aa78                        . = ALIGN (0x4)
                 [!provide]                        PROVIDE (__fini_array_start = .)
  *(SORT_BY_NAME(.fini_array.*))
  *(.fini_array*)
- .fini_array    0x0800aa58        0x4 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+ .fini_array    0x0800aa78        0x4 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtbegin.o
                 [!provide]                        PROVIDE (__fini_array_end = .)
-                0x0800aa5c                        . = ALIGN (0x4)
-                0x0800aa5c                        _sidata = LOADADDR (.data)
+                0x0800aa7c                        . = ALIGN (0x4)
+                0x0800aa7c                        _sidata = LOADADDR (.data)
 
-.rel.dyn        0x0800aa5c        0x0
- .rel.iplt      0x0800aa5c        0x0 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+.rel.dyn        0x0800aa7c        0x0
+ .rel.iplt      0x0800aa7c        0x0 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtbegin.o
 
-.data           0x20000000      0x230 load address 0x0800aa5c
+.data           0x20000000      0x230 load address 0x0800aa7c
                 0x20000000                        . = ALIGN (0x4)
                 0x20000000                        _sdata = .
  *(.data)
@@ -2872,12 +2871,12 @@ LOAD C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+
  *(.RamFunc*)
                 0x20000230                        . = ALIGN (0x4)
                 0x20000230                        _edata = .
-                0x0800ac8c                        _siccmram = LOADADDR (.ccmram)
+                0x0800acac                        _siccmram = LOADADDR (.ccmram)
 
-.igot.plt       0x20000230        0x0 load address 0x0800ac8c
+.igot.plt       0x20000230        0x0 load address 0x0800acac
  .igot.plt      0x20000230        0x0 C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtbegin.o
 
-.ccmram         0x10000000        0x0 load address 0x0800ac8c
+.ccmram         0x10000000        0x0 load address 0x0800acac
                 0x10000000                        . = ALIGN (0x4)
                 0x10000000                        _sccmram = .
  *(.ccmram)
@@ -2941,82 +2940,84 @@ LOAD C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+
                 0x20000930        0x4 build/sysmem.o
  .bss.SpeedMrpmFil.0
                 0x20000934        0x4 build/tim_drv.o
+ .bss.SpeedMrpmTemp
+                0x20000938        0x4 build/tim_drv.o
+                0x20000938                SpeedMrpmTemp
  .bss.EnCoSpeed
-                0x20000938        0xc build/tim_drv.o
-                0x20000938                EnCoSpeed
+                0x2000093c        0xc build/tim_drv.o
+                0x2000093c                EnCoSpeed
  .bss.slow_divider
-                0x20000944        0x2 build/adc_drv.o
+                0x20000948        0x2 build/adc_drv.o
  .bss.slow_busy
-                0x20000946        0x1 build/adc_drv.o
- *fill*         0x20000947        0x1 
+                0x2000094a        0x1 build/adc_drv.o
+ *fill*         0x2000094b        0x1 
  .bss.offset_sum_w
-                0x20000948        0x4 build/adc_drv.o
- .bss.offset_sum_u
                 0x2000094c        0x4 build/adc_drv.o
+ .bss.offset_sum_u
+                0x20000950        0x4 build/adc_drv.o
  .bss.offset_ready
-                0x20000950        0x1 build/adc_drv.o
+                0x20000954        0x1 build/adc_drv.o
  .bss.offset_active
-                0x20000951        0x1 build/adc_drv.o
- *fill*         0x20000952        0x2 
+                0x20000955        0x1 build/adc_drv.o
+ *fill*         0x20000956        0x2 
  .bss.offset_count
-                0x20000954        0x4 build/adc_drv.o
- .bss.AdcControlDeadlineMisses
                 0x20000958        0x4 build/adc_drv.o
-                0x20000958                AdcControlDeadlineMisses
- .bss.AdcControlCyclesMax
+ .bss.AdcControlDeadlineMisses
                 0x2000095c        0x4 build/adc_drv.o
-                0x2000095c                AdcControlCyclesMax
- .bss.AdcFault  0x20000960        0x4 build/adc_drv.o
-                0x20000960                AdcFault
+                0x2000095c                AdcControlDeadlineMisses
+ .bss.AdcControlCyclesMax
+                0x20000960        0x4 build/adc_drv.o
+                0x20000960                AdcControlCyclesMax
+ .bss.AdcFault  0x20000964        0x4 build/adc_drv.o
+                0x20000964                AdcFault
  .bss.AdcSlowSamples
-                0x20000964        0x4 build/adc_drv.o
-                0x20000964                AdcSlowSamples
- .bss.AdcCurrentSamples
                 0x20000968        0x4 build/adc_drv.o
-                0x20000968                AdcCurrentSamples
- .bss.AdcRawW   0x2000096c        0x2 build/adc_drv.o
-                0x2000096c                AdcRawW
- .bss.AdcRawU   0x2000096e        0x2 build/adc_drv.o
-                0x2000096e                AdcRawU
- .bss.ADC_Slow  0x20000970        0x6 build/adc_drv.o
-                0x20000970                ADC_Slow
- *fill*         0x20000976        0x2 
+                0x20000968                AdcSlowSamples
+ .bss.AdcCurrentSamples
+                0x2000096c        0x4 build/adc_drv.o
+                0x2000096c                AdcCurrentSamples
+ .bss.AdcRawW   0x20000970        0x2 build/adc_drv.o
+                0x20000970                AdcRawW
+ .bss.AdcRawU   0x20000972        0x2 build/adc_drv.o
+                0x20000972                AdcRawU
+ .bss.ADC_Slow  0x20000974        0x6 build/adc_drv.o
+                0x20000974                ADC_Slow
+ *fill*         0x2000097a        0x2 
  .bss.AdcFilPara
-                0x20000978       0x1c build/adc_drv.o
-                0x20000978                AdcFilPara
- .bss.AdcPara   0x20000994       0x20 build/adc_drv.o
-                0x20000994                AdcPara
+                0x2000097c       0x1c build/adc_drv.o
+                0x2000097c                AdcFilPara
+ .bss.AdcPara   0x20000998       0x20 build/adc_drv.o
+                0x20000998                AdcPara
  .bss.FocWaveTxErrors
-                0x200009b4        0x4 build/foc_wave.o
-                0x200009b4                FocWaveTxErrors
- .bss.FocWaveTxDropped
                 0x200009b8        0x4 build/foc_wave.o
-                0x200009b8                FocWaveTxDropped
- .bss.FocWaveDropped
+                0x200009b8                FocWaveTxErrors
+ .bss.FocWaveTxDropped
                 0x200009bc        0x4 build/foc_wave.o
-                0x200009bc                FocWaveDropped
- .bss.FocWaveSent
+                0x200009bc                FocWaveTxDropped
+ .bss.FocWaveDropped
                 0x200009c0        0x4 build/foc_wave.o
-                0x200009c0                FocWaveSent
- .bss.FocWaveSamples
+                0x200009c0                FocWaveDropped
+ .bss.FocWaveSent
                 0x200009c4        0x4 build/foc_wave.o
-                0x200009c4                FocWaveSamples
- .bss.FocWaveFault
+                0x200009c4                FocWaveSent
+ .bss.FocWaveSamples
                 0x200009c8        0x4 build/foc_wave.o
-                0x200009c8                FocWaveFault
+                0x200009c8                FocWaveSamples
+ .bss.FocWaveFault
+                0x200009cc        0x4 build/foc_wave.o
+                0x200009cc                FocWaveFault
  .bss.FocWaveEnabled
-                0x200009cc        0x1 build/foc_wave.o
-                0x200009cc                FocWaveEnabled
- *fill*         0x200009cd        0x1 
+                0x200009d0        0x1 build/foc_wave.o
+                0x200009d0                FocWaveEnabled
+ *fill*         0x200009d1        0x1 
  .bss.tx_frames
-                0x200009ce        0x2 build/foc_wave.o
+                0x200009d2        0x2 build/foc_wave.o
  .bss.capture_clock
-                0x200009d0        0x4 build/foc_wave.o
- .bss.read_pos  0x200009d4        0x4 build/foc_wave.o
+                0x200009d4        0x4 build/foc_wave.o
+ .bss.read_pos  0x200009d8        0x4 build/foc_wave.o
  .bss.write_pos
-                0x200009d8        0x4 build/foc_wave.o
- .bss.frames    0x200009dc      0x800 build/foc_wave.o
- *fill*         0x200011dc        0x4 
+                0x200009dc        0x4 build/foc_wave.o
+ .bss.frames    0x200009e0      0x800 build/foc_wave.o
  .bss.g_keyInfo
                 0x200011e0       0x60 build/key_drv.o
  .bss.AdcVr.0   0x20001240        0x4 build/htmi_app.o
@@ -3385,7 +3386,7 @@ LOAD C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+
  .comment       0x00000043       0x44 build/fault.o
  .comment       0x00000043       0x44 build/foc.o
 
-.debug_info     0x00000000    0x2264e
+.debug_info     0x00000000    0x22856
  .debug_info    0x00000000      0x701 build/main.o
  .debug_info    0x00000701      0x5db build/gpio.o
  .debug_info    0x00000cdc     0x12bc build/adc.o
@@ -3410,23 +3411,23 @@ LOAD C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+
  .debug_info    0x000178d3      0x1b9 build/arm_sin_f32.o
  .debug_info    0x00017a8c      0x1b9 build/arm_cos_f32.o
  .debug_info    0x00017c45     0x153b build/arm_common_tables.o
- .debug_info    0x00019180      0x3dd build/tim_drv.o
- .debug_info    0x0001955d     0x1571 build/adc_drv.o
- .debug_info    0x0001aace      0xc8f build/foc_wave.o
- .debug_info    0x0001b75d      0x3b0 build/led_drv.o
- .debug_info    0x0001bb0d      0x70b build/key_drv.o
- .debug_info    0x0001c218      0xd02 build/task.o
- .debug_info    0x0001cf1a      0x809 build/htmi_app.o
- .debug_info    0x0001d723     0x13b2 build/motor_ctrl.o
- .debug_info    0x0001ead5      0x651 build/motor_para.o
- .debug_info    0x0001f126      0x49c build/pid.o
- .debug_info    0x0001f5c2      0xd11 build/sen.o
- .debug_info    0x000202d3     0x15dc build/param_ident.o
- .debug_info    0x000218af      0x6f1 build/fault.o
- .debug_info    0x00021fa0      0x67e build/foc.o
- .debug_info    0x0002261e       0x30 build/startup_stm32f407xx.o
+ .debug_info    0x00019180      0x3e5 build/tim_drv.o
+ .debug_info    0x00019565     0x156d build/adc_drv.o
+ .debug_info    0x0001aad2      0xdb0 build/foc_wave.o
+ .debug_info    0x0001b882      0x3b0 build/led_drv.o
+ .debug_info    0x0001bc32      0x70b build/key_drv.o
+ .debug_info    0x0001c33d      0xde5 build/task.o
+ .debug_info    0x0001d122      0x809 build/htmi_app.o
+ .debug_info    0x0001d92b     0x13b2 build/motor_ctrl.o
+ .debug_info    0x0001ecdd      0x651 build/motor_para.o
+ .debug_info    0x0001f32e      0x49c build/pid.o
+ .debug_info    0x0001f7ca      0xd11 build/sen.o
+ .debug_info    0x000204db     0x15dc build/param_ident.o
+ .debug_info    0x00021ab7      0x6f1 build/fault.o
+ .debug_info    0x000221a8      0x67e build/foc.o
+ .debug_info    0x00022826       0x30 build/startup_stm32f407xx.o
 
-.debug_abbrev   0x00000000     0x537e
+.debug_abbrev   0x00000000     0x5398
  .debug_abbrev  0x00000000      0x206 build/main.o
  .debug_abbrev  0x00000206      0x160 build/gpio.o
  .debug_abbrev  0x00000366      0x261 build/adc.o
@@ -3452,22 +3453,22 @@ LOAD C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+
  .debug_abbrev  0x00003299       0xce build/arm_cos_f32.o
  .debug_abbrev  0x00003367       0xb9 build/arm_common_tables.o
  .debug_abbrev  0x00003420      0x12e build/tim_drv.o
- .debug_abbrev  0x0000354e      0x366 build/adc_drv.o
- .debug_abbrev  0x000038b4      0x25b build/foc_wave.o
- .debug_abbrev  0x00003b0f      0x1a4 build/led_drv.o
- .debug_abbrev  0x00003cb3      0x22c build/key_drv.o
- .debug_abbrev  0x00003edf      0x32e build/task.o
- .debug_abbrev  0x0000420d      0x1e2 build/htmi_app.o
- .debug_abbrev  0x000043ef      0x31a build/motor_ctrl.o
- .debug_abbrev  0x00004709      0x207 build/motor_para.o
- .debug_abbrev  0x00004910      0x155 build/pid.o
- .debug_abbrev  0x00004a65      0x1f2 build/sen.o
- .debug_abbrev  0x00004c57      0x3a7 build/param_ident.o
- .debug_abbrev  0x00004ffe      0x18c build/fault.o
- .debug_abbrev  0x0000518a      0x1d7 build/foc.o
- .debug_abbrev  0x00005361       0x1d build/startup_stm32f407xx.o
+ .debug_abbrev  0x0000354e      0x36f build/adc_drv.o
+ .debug_abbrev  0x000038bd      0x26c build/foc_wave.o
+ .debug_abbrev  0x00003b29      0x1a4 build/led_drv.o
+ .debug_abbrev  0x00003ccd      0x22c build/key_drv.o
+ .debug_abbrev  0x00003ef9      0x32e build/task.o
+ .debug_abbrev  0x00004227      0x1e2 build/htmi_app.o
+ .debug_abbrev  0x00004409      0x31a build/motor_ctrl.o
+ .debug_abbrev  0x00004723      0x207 build/motor_para.o
+ .debug_abbrev  0x0000492a      0x155 build/pid.o
+ .debug_abbrev  0x00004a7f      0x1f2 build/sen.o
+ .debug_abbrev  0x00004c71      0x3a7 build/param_ident.o
+ .debug_abbrev  0x00005018      0x18c build/fault.o
+ .debug_abbrev  0x000051a4      0x1d7 build/foc.o
+ .debug_abbrev  0x0000537b       0x1d build/startup_stm32f407xx.o
 
-.debug_loc      0x00000000    0x15773
+.debug_loc      0x00000000    0x15742
  .debug_loc     0x00000000       0x66 build/main.o
  .debug_loc     0x00000066       0x39 build/gpio.o
  .debug_loc     0x0000009f      0x1c0 build/adc.o
@@ -3491,20 +3492,20 @@ LOAD C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+
  .debug_loc     0x00012b04      0x583 build/syscalls.o
  .debug_loc     0x00013087      0x140 build/arm_sin_f32.o
  .debug_loc     0x000131c7      0x140 build/arm_cos_f32.o
- .debug_loc     0x00013307       0x63 build/tim_drv.o
- .debug_loc     0x0001336a      0x31a build/adc_drv.o
- .debug_loc     0x00013684      0x280 build/foc_wave.o
- .debug_loc     0x00013904      0x1c7 build/led_drv.o
- .debug_loc     0x00013acb      0x1ce build/key_drv.o
- .debug_loc     0x00013c99      0x15f build/task.o
- .debug_loc     0x00013df8       0xdf build/htmi_app.o
- .debug_loc     0x00013ed7       0xd4 build/motor_ctrl.o
- .debug_loc     0x00013fab      0x577 build/motor_para.o
- .debug_loc     0x00014522       0xee build/pid.o
- .debug_loc     0x00014610      0x366 build/sen.o
- .debug_loc     0x00014976      0xa6f build/param_ident.o
- .debug_loc     0x000153e5       0x44 build/fault.o
- .debug_loc     0x00015429      0x34a build/foc.o
+ .debug_loc     0x00013307       0x32 build/tim_drv.o
+ .debug_loc     0x00013339      0x31a build/adc_drv.o
+ .debug_loc     0x00013653      0x280 build/foc_wave.o
+ .debug_loc     0x000138d3      0x1c7 build/led_drv.o
+ .debug_loc     0x00013a9a      0x1ce build/key_drv.o
+ .debug_loc     0x00013c68      0x15f build/task.o
+ .debug_loc     0x00013dc7       0xdf build/htmi_app.o
+ .debug_loc     0x00013ea6       0xd4 build/motor_ctrl.o
+ .debug_loc     0x00013f7a      0x577 build/motor_para.o
+ .debug_loc     0x000144f1       0xee build/pid.o
+ .debug_loc     0x000145df      0x366 build/sen.o
+ .debug_loc     0x00014945      0xa6f build/param_ident.o
+ .debug_loc     0x000153b4       0x44 build/fault.o
+ .debug_loc     0x000153f8      0x34a build/foc.o
 
 .debug_aranges  0x00000000     0x13b0
  .debug_aranges
@@ -3586,7 +3587,7 @@ LOAD C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+
  .debug_aranges
                 0x00001388       0x28 build/startup_stm32f407xx.o
 
-.debug_ranges   0x00000000     0x11d0
+.debug_ranges   0x00000000     0x11e8
  .debug_ranges  0x00000000       0x20 build/main.o
  .debug_ranges  0x00000020       0x10 build/gpio.o
  .debug_ranges  0x00000030       0x28 build/adc.o
@@ -3611,22 +3612,22 @@ LOAD C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+
  .debug_ranges  0x00000e78       0x10 build/arm_sin_f32.o
  .debug_ranges  0x00000e88       0x10 build/arm_cos_f32.o
  .debug_ranges  0x00000e98       0x18 build/tim_drv.o
- .debug_ranges  0x00000eb0       0x60 build/adc_drv.o
- .debug_ranges  0x00000f10       0x20 build/foc_wave.o
- .debug_ranges  0x00000f30       0x28 build/led_drv.o
- .debug_ranges  0x00000f58       0x38 build/key_drv.o
- .debug_ranges  0x00000f90       0x30 build/task.o
- .debug_ranges  0x00000fc0       0x18 build/htmi_app.o
- .debug_ranges  0x00000fd8       0x48 build/motor_ctrl.o
- .debug_ranges  0x00001020       0x40 build/motor_para.o
- .debug_ranges  0x00001060       0x20 build/pid.o
- .debug_ranges  0x00001080       0x50 build/sen.o
- .debug_ranges  0x000010d0       0xa8 build/param_ident.o
- .debug_ranges  0x00001178       0x10 build/fault.o
- .debug_ranges  0x00001188       0x28 build/foc.o
- .debug_ranges  0x000011b0       0x20 build/startup_stm32f407xx.o
+ .debug_ranges  0x00000eb0       0x78 build/adc_drv.o
+ .debug_ranges  0x00000f28       0x20 build/foc_wave.o
+ .debug_ranges  0x00000f48       0x28 build/led_drv.o
+ .debug_ranges  0x00000f70       0x38 build/key_drv.o
+ .debug_ranges  0x00000fa8       0x30 build/task.o
+ .debug_ranges  0x00000fd8       0x18 build/htmi_app.o
+ .debug_ranges  0x00000ff0       0x48 build/motor_ctrl.o
+ .debug_ranges  0x00001038       0x40 build/motor_para.o
+ .debug_ranges  0x00001078       0x20 build/pid.o
+ .debug_ranges  0x00001098       0x50 build/sen.o
+ .debug_ranges  0x000010e8       0xa8 build/param_ident.o
+ .debug_ranges  0x00001190       0x10 build/fault.o
+ .debug_ranges  0x000011a0       0x28 build/foc.o
+ .debug_ranges  0x000011c8       0x20 build/startup_stm32f407xx.o
 
-.debug_line     0x00000000    0x171bd
+.debug_line     0x00000000    0x171e7
  .debug_line    0x00000000      0x3d3 build/main.o
  .debug_line    0x000003d3      0x2bf build/gpio.o
  .debug_line    0x00000692      0x694 build/adc.o
@@ -3651,21 +3652,21 @@ LOAD C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+
  .debug_line    0x00011a76      0x294 build/arm_sin_f32.o
  .debug_line    0x00011d0a      0x297 build/arm_cos_f32.o
  .debug_line    0x00011fa1      0x1f8 build/arm_common_tables.o
- .debug_line    0x00012199      0x2ce build/tim_drv.o
- .debug_line    0x00012467      0x83f build/adc_drv.o
- .debug_line    0x00012ca6      0x5c3 build/foc_wave.o
- .debug_line    0x00013269      0x2c9 build/led_drv.o
- .debug_line    0x00013532      0x431 build/key_drv.o
- .debug_line    0x00013963      0x504 build/task.o
- .debug_line    0x00013e67      0x458 build/htmi_app.o
- .debug_line    0x000142bf      0x6f5 build/motor_ctrl.o
- .debug_line    0x000149b4      0x44b build/motor_para.o
- .debug_line    0x00014dff      0x2ee build/pid.o
- .debug_line    0x000150ed      0x4e9 build/sen.o
- .debug_line    0x000155d6     0x1117 build/param_ident.o
- .debug_line    0x000166ed      0x440 build/fault.o
- .debug_line    0x00016b2d      0x61c build/foc.o
- .debug_line    0x00017149       0x74 build/startup_stm32f407xx.o
+ .debug_line    0x00012199      0x2d1 build/tim_drv.o
+ .debug_line    0x0001246a      0x843 build/adc_drv.o
+ .debug_line    0x00012cad      0x5ce build/foc_wave.o
+ .debug_line    0x0001327b      0x2c9 build/led_drv.o
+ .debug_line    0x00013544      0x431 build/key_drv.o
+ .debug_line    0x00013975      0x518 build/task.o
+ .debug_line    0x00013e8d      0x458 build/htmi_app.o
+ .debug_line    0x000142e5      0x6f7 build/motor_ctrl.o
+ .debug_line    0x000149dc      0x44b build/motor_para.o
+ .debug_line    0x00014e27      0x2f0 build/pid.o
+ .debug_line    0x00015117      0x4e9 build/sen.o
+ .debug_line    0x00015600     0x1117 build/param_ident.o
+ .debug_line    0x00016717      0x440 build/fault.o
+ .debug_line    0x00016b57      0x61c build/foc.o
+ .debug_line    0x00017173       0x74 build/startup_stm32f407xx.o
 
 .debug_str      0x00000000     0x6885
  .debug_str     0x00000000     0x6885 build/main.o
@@ -3695,10 +3696,10 @@ LOAD C:/Users/sunhao/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+
  .debug_str     0x00006885      0xb2a build/arm_common_tables.o
  .debug_str     0x00006885      0x2b4 build/tim_drv.o
  .debug_str     0x00006885      0xd2f build/adc_drv.o
- .debug_str     0x00006885      0x934 build/foc_wave.o
+ .debug_str     0x00006885      0x98e build/foc_wave.o
  .debug_str     0x00006885      0x25d build/led_drv.o
  .debug_str     0x00006885      0x456 build/key_drv.o
- .debug_str     0x00006885      0x950 build/task.o
+ .debug_str     0x00006885      0x984 build/task.o
  .debug_str     0x00006885      0x476 build/htmi_app.o
  .debug_str     0x00006885      0xba0 build/motor_ctrl.o
  .debug_str     0x00006885      0x397 build/motor_para.o
@@ -4424,6 +4425,7 @@ Motor                                             build/motor_ctrl.o
                                                   build/motor_para.o
                                                   build/htmi_app.o
                                                   build/task.o
+                                                  build/foc_wave.o
                                                   build/tim_drv.o
 MotorAngleGet                                     build/tim_drv.o
                                                   build/motor_ctrl.o
@@ -4488,6 +4490,7 @@ Park                                              build/motor_ctrl.o
                                                   build/fault.o
                                                   build/param_ident.o
                                                   build/sen.o
+                                                  build/foc_wave.o
 ParkCale                                          build/foc.o
                                                   build/motor_ctrl.o
 PendSV_Handler                                    build/stm32f4xx_it.o
@@ -4523,13 +4526,16 @@ SpdRefGXieLv                                      build/motor_ctrl.o
                                                   build/sen.o
 SpeedCloseloop                                    build/sen.o
                                                   build/motor_ctrl.o
+SpeedMrpmTemp                                     build/tim_drv.o
 Svpwm                                             build/foc.o
                                                   build/param_ident.o
                                                   build/sen.o
                                                   build/motor_ctrl.o
+                                                  build/task.o
 SvpwmCal                                          build/foc.o
                                                   build/sen.o
                                                   build/motor_ctrl.o
+                                                  build/task.o
 SysTick_Handler                                   build/stm32f4xx_it.o
 SystemClock_Config                                build/main.o
 SystemCoreClock                                   build/system_stm32f4xx.o

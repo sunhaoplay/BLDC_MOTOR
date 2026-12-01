@@ -1,4 +1,4 @@
-ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 1
+ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s 			page 1
 
 
    1              		.cpu cortex-m4
@@ -58,7 +58,7 @@ ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 1
   28:MotorFoc/param_ident.c ****     float start_theta;                /**< 启动辨识时的编码器电角度。 */
   29:MotorFoc/param_ident.c ****     float axis_center_sum;            /**< Ld/Lq 准备阶段 PI 中心电压累计值。 */
   30:MotorFoc/param_ident.c ****     float axis_center_voltage;        /**< Ld/Lq 双极性激励的中心电压。 */
-ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 2
+ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s 			page 2
 
 
   31:MotorFoc/param_ident.c ****     float axis_last_current;          /**< 上一有效周期的被辨识轴电流。 */
@@ -118,7 +118,7 @@ ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 1
   45 0018 B4EEE70A 		vcmpe.f32	s0, s15
   46 001c F1EE10FA 		vmrs	APSR_nzcv, FPSCR
   47 0020 05D4     		bmi	.L6
-ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 3
+ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s 			page 3
 
 
   48              		.loc 1 68 47 discriminator 6 view .LVU5
@@ -178,7 +178,7 @@ ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 1
   93              		.loc 1 79 55 discriminator 3 view .LVU12
   94 0018 DFED087A 		vldr.32	s15, .L19+4
   95 001c B4EEE70A 		vcmpe.f32	s0, s15
-ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 4
+ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s 			page 4
 
 
   96 0020 F1EE10FA 		vmrs	APSR_nzcv, FPSCR
@@ -238,7 +238,7 @@ ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 1
  140              		.loc 1 91 1 view .LVU20
  141 000a B2EE080A 		vmov.f32	s0, #1.2e+1
  142              	.LVL3:
-ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 5
+ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s 			page 5
 
 
  143              		.loc 1 91 1 view .LVU21
@@ -298,7 +298,7 @@ ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 1
  129:MotorFoc/param_ident.c ****         // Lq辨识时使用d轴PI把Id维持在零附近
  130:MotorFoc/param_ident.c ****         pi_id.Ref = 0.0f;
  131:MotorFoc/param_ident.c ****         pi_id.Fbk = Park.Ds;
-ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 6
+ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s 			page 6
 
 
  132:MotorFoc/param_ident.c ****         PiController((M_PI_Control)&pi_id);
@@ -358,7 +358,7 @@ ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 1
  185              		.loc 1 162 5 is_stmt 1 view .LVU33
  186              		.loc 1 162 36 is_stmt 0 view .LVU34
  187 0012 1A63     		str	r2, [r3, #48]	@ float
-ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 7
+ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s 			page 7
 
 
  163:MotorFoc/param_ident.c ****     g_paramIdentRuntime.axis_sum_y = 0.0f;
@@ -418,7 +418,7 @@ ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 1
  228              		.loc 1 178 5 view .LVU47
  229              		.loc 1 178 9 is_stmt 0 view .LVU48
  230 0000 D0ED007A 		vldr.32	s15, [r0]
-ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 8
+ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s 			page 8
 
 
  231              		.loc 1 178 30 view .LVU49
@@ -478,7 +478,7 @@ ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 1
  266              		.loc 1 181 16 view .LVU63
  267 003e 7047     		bx	lr
  268              	.LVL9:
-ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 9
+ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s 			page 9
 
 
  269              	.L38:
@@ -538,7 +538,7 @@ ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 1
  216:MotorFoc/param_ident.c ****     if (g_paramIdentRuntime.axis_prev_valid &&
  217:MotorFoc/param_ident.c ****         (g_paramIdentRuntime.axis_voltage_delay_count >= 2U))
  218:MotorFoc/param_ident.c ****     {
-ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 10
+ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s 			page 10
 
 
  219:MotorFoc/param_ident.c ****         // x为电流变化率，y为扣除Rs压降后的电感电压
@@ -598,7 +598,7 @@ ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 1
  273:MotorFoc/param_ident.c ****         ParamIdent_ApplyVoltage(axis_voltage, 0.0f, PARAM_IDENT_CONTROL_Q_AXIS);
  274:MotorFoc/param_ident.c ****     }
  275:MotorFoc/param_ident.c ****     else
-ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 11
+ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s 			page 11
 
 
  276:MotorFoc/param_ident.c ****     {
@@ -658,7 +658,7 @@ ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 1
  316              		.loc 1 310 5 view .LVU73
  317              		.loc 1 310 21 is_stmt 0 view .LVU74
  318 0006 2B4B     		ldr	r3, .L49
-ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 12
+ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s 			page 12
 
 
  319 0008 9B8C     		ldrh	r3, [r3, #36]
@@ -718,7 +718,7 @@ ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 1
  325:MotorFoc/param_ident.c ****     // 斜率为电感，截距为该轴的等效电压偏置
  326:MotorFoc/param_ident.c ****     *inductance = (sample_count * g_paramIdentRuntime.axis_sum_xy -
  358              		.loc 1 326 5 is_stmt 1 view .LVU88
-ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 13
+ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s 			page 13
 
 
  359              		.loc 1 326 54 is_stmt 0 view .LVU89
@@ -778,7 +778,7 @@ ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 1
  401              		.loc 1 332 53 discriminator 1 view .LVU108
  402 009a 18B1     		cbz	r0, .L47
  332:MotorFoc/param_ident.c ****         ParamIdent_IsFinite(*voltage_offset);
-ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 14
+ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s 			page 14
 
 
  403              		.loc 1 332 53 discriminator 3 view .LVU109
@@ -838,7 +838,7 @@ ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 1
  453              		.loc 1 126 1 is_stmt 1 view -0
  454              		.cfi_startproc
  455              		@ args = 0, pretend = 0, frame = 0
-ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 15
+ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s 			page 15
 
 
  456              		@ frame_needed = 0, uses_anonymous_args = 0
@@ -898,7 +898,7 @@ ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 1
  149:MotorFoc/param_ident.c **** 
  496              		.loc 1 149 1 is_stmt 0 view .LVU130
  497 0026 38BD     		pop	{r3, r4, r5, pc}
-ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 16
+ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s 			page 16
 
 
  498              	.LVL25:
@@ -958,7 +958,7 @@ ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 1
  536              		.loc 1 139 19 view .LVU146
  537 0048 6B60     		str	r3, [r5, #4]	@ float
  140:MotorFoc/param_ident.c ****         uq_command = pi_iq.Out;
-ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 17
+ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s 			page 17
 
 
  538              		.loc 1 140 9 is_stmt 1 view .LVU147
@@ -1018,7 +1018,7 @@ ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 1
  210:MotorFoc/param_ident.c ****     float axis_voltage;
  586              		.loc 1 210 5 view .LVU156
  211:MotorFoc/param_ident.c **** 
-ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 18
+ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s 			page 18
 
 
  587              		.loc 1 211 5 view .LVU157
@@ -1078,7 +1078,7 @@ ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 1
  626 003e 27EE267A 		vmul.f32	s14, s14, s13
  627              	.LVL36:
  222:MotorFoc/param_ident.c ****             g_paramIdent.result_Rs * current_mid;
-ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 19
+ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s 			page 19
 
 
  628              		.loc 1 222 9 is_stmt 1 view .LVU173
@@ -1138,7 +1138,7 @@ ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 1
  228:MotorFoc/param_ident.c ****         g_paramIdent.sample_count++;
  665              		.loc 1 228 58 view .LVU191
  666 0080 67EE877A 		vmul.f32	s15, s15, s14
-ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 20
+ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s 			page 20
 
 
  667              	.LVL40:
@@ -1198,7 +1198,7 @@ ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 1
  706 00b4 F1EE10FA 		vmrs	APSR_nzcv, FPSCR
  707 00b8 2BDD     		ble	.L83
  246:MotorFoc/param_ident.c ****         }
-ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 21
+ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s 			page 21
 
 
  708              		.loc 1 246 10 is_stmt 1 view .LVU207
@@ -1258,7 +1258,7 @@ ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 1
  747              		.loc 1 284 52 is_stmt 0 view .LVU222
  748 00e8 B0EE480A 		vmov.f32	s0, s16
  749 00ec FFF7FEFF 		bl	ParamIdent_ActualVoltage
-ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 22
+ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s 			page 22
 
 
  750              	.LVL49:
@@ -1318,7 +1318,7 @@ ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 1
  250:MotorFoc/param_ident.c ****         }
  793              		.loc 1 250 9 is_stmt 1 view .LVU234
  250:MotorFoc/param_ident.c ****         }
-ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 23
+ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s 			page 23
 
 
  794              		.loc 1 250 22 is_stmt 0 view .LVU235
@@ -1378,7 +1378,7 @@ ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 1
  263:MotorFoc/param_ident.c ****         }
  835              		.loc 1 263 22 is_stmt 0 view .LVU249
  836 015a DFED137A 		vldr.32	s15, .L86+20
-ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 24
+ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s 			page 24
 
 
  837 015e 30EE670A 		vsub.f32	s0, s0, s15
@@ -1438,7 +1438,7 @@ ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 1
  878 0192 00BF     		.align	2
  879              	.L86:
  880 0194 00000000 		.word	Park
-ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 25
+ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s 			page 25
 
 
  881 0198 00000000 		.word	g_paramIdentRuntime
@@ -1498,7 +1498,7 @@ ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 1
  106:MotorFoc/param_ident.c ****     pi_iq.Fbk = Park.Qs;
  929              		.loc 1 106 5 view .LVU271
  106:MotorFoc/param_ident.c ****     pi_iq.Fbk = Park.Qs;
-ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 26
+ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s 			page 26
 
 
  930              		.loc 1 106 15 is_stmt 0 view .LVU272
@@ -1558,7 +1558,7 @@ ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 1
  968              	.L91:
  115:MotorFoc/param_ident.c **** 
  969              		.loc 1 115 1 view .LVU289
-ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 27
+ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s 			page 27
 
 
  970              		.align	2
@@ -1618,7 +1618,7 @@ ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 1
  348:MotorFoc/param_ident.c ****     Svpwm.Ualpha = 0.0f;
  1013              		.loc 1 348 5 is_stmt 1 view .LVU300
  1014              		.loc 1 348 18 is_stmt 0 view .LVU301
-ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 28
+ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s 			page 28
 
 
  1015 000e 154A     		ldr	r2, .L100+4
@@ -1678,7 +1678,7 @@ ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 1
  359:MotorFoc/param_ident.c ****     // MotorStop()沿用现有停机过程；已有故障时不得把M_ERR覆盖为STOP
  360:MotorFoc/param_ident.c ****     MotorStop();
  1059              		.loc 1 360 5 is_stmt 1 view .LVU322
-ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 29
+ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s 			page 29
 
 
  1060 003a FFF7FEFF 		bl	MotorStop
@@ -1738,7 +1738,7 @@ ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 1
  1103 0070 00000000 		.word	Motor
  1104 0074 00000000 		.word	Fault
  1105              		.cfi_endproc
-ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 30
+ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s 			page 30
 
 
  1106              	.LFE281:
@@ -1798,7 +1798,7 @@ ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 1
  381:MotorFoc/param_ident.c ****     g_paramIdent.voltage_offset = 0.0f;
  1147              		.loc 1 381 5 is_stmt 1 view .LVU350
  1148              		.loc 1 381 33 is_stmt 0 view .LVU351
-ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 31
+ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s 			page 31
 
 
  1149 0014 9161     		str	r1, [r2, #24]	@ float
@@ -1858,7 +1858,7 @@ ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 1
  1189 003e 0D4B     		ldr	r3, .L105+4
  1190              	.LVL79:
  1191              		.loc 1 392 37 view .LVU369
-ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 32
+ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s 			page 32
 
 
  1192 0040 0021     		movs	r1, #0
@@ -1918,7 +1918,7 @@ ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 1
  1233 005e DA62     		str	r2, [r3, #44]	@ float
  406:MotorFoc/param_ident.c ****     g_paramIdentRuntime.axis_sum_x = 0.0f;
  1234              		.loc 1 406 5 is_stmt 1 view .LVU396
-ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 33
+ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s 			page 33
 
 
  1235              		.loc 1 406 36 is_stmt 0 view .LVU397
@@ -1978,7 +1978,7 @@ ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 1
  1277              		.loc 1 420 1 view .LVU410
  1278 0004 0128     		cmp	r0, #1
  1279 0006 14BF     		ite	ne
-ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 34
+ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s 			page 34
 
 
  1280 0008 0020     		movne	r0, #0
@@ -2038,7 +2038,7 @@ ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 1
  1315              		.loc 1 441 14 is_stmt 0 view .LVU416
  1316 0008 134B     		ldr	r3, .L117+4
  1317 000a 1B88     		ldrh	r3, [r3]
-ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 35
+ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s 			page 35
 
 
  1318              		.loc 1 441 8 view .LVU417
@@ -2098,7 +2098,7 @@ ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 1
  1354 0030 0028     		cmp	r0, #0
  1355 0032 FAD1     		bne	.L110
  434:MotorFoc/param_ident.c ****         g_paramIdent.status = PARAM_IDENT_STATUS_FAILED;
-ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 36
+ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s 			page 36
 
 
  1356              		.loc 1 434 9 is_stmt 1 view .LVU433
@@ -2158,7 +2158,7 @@ ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 1
  1400              		.thumb_func
  1402              	ParamIdent_MonitorModeExit:
  1403              	.LFB285:
-ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 37
+ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s 			page 37
 
 
  457:MotorFoc/param_ident.c **** 
@@ -2218,7 +2218,7 @@ ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 1
  468:MotorFoc/param_ident.c ****             g_paramIdent.error = PARAM_IDENT_ERROR_ABORTED_BY_FAULT;
  1447              		.loc 1 468 13 is_stmt 1 view .LVU460
  1448              		.loc 1 468 32 is_stmt 0 view .LVU461
-ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 38
+ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s 			page 38
 
 
  1449 0028 044B     		ldr	r3, .L124+4
@@ -2278,7 +2278,7 @@ ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 1
  1493              		.cfi_def_cfa_offset 28
  1494              		.cfi_offset 80, -28
  1495              		.cfi_offset 81, -24
-ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 39
+ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s 			page 39
 
 
  1496              		.cfi_offset 82, -20
@@ -2338,7 +2338,7 @@ ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 1
  494:MotorFoc/param_ident.c ****     case PARAM_IDENT_STATE_INIT:
  495:MotorFoc/param_ident.c ****         ParamIdent_ApplyVoltage(0.0f, 0.0f, PARAM_IDENT_CONTROL_NONE);
  1535              		.loc 1 495 9 is_stmt 1 view .LVU481
-ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 40
+ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s 			page 40
 
 
  1536 002e 9FEDA90A 		vldr.32	s0, .L173+4
@@ -2398,7 +2398,7 @@ ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 1
  508:MotorFoc/param_ident.c ****         if (g_paramIdentRuntime.id_ref < (target_current - PARAM_IDENT_CURRENT_RAMP_STEP))
  1578              		.loc 1 508 9 is_stmt 1 view .LVU496
  1579              		.loc 1 508 32 is_stmt 0 view .LVU497
-ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 41
+ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s 			page 41
 
 
  1580 006e D2ED027A 		vldr.32	s15, [r2, #8]
@@ -2458,7 +2458,7 @@ ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 1
  1618 00ba 40F03E81 		bne	.L126
  525:MotorFoc/param_ident.c ****         {
  526:MotorFoc/param_ident.c ****             g_paramIdentRuntime.state_count = 0U;
-ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 42
+ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s 			page 42
 
 
  1619              		.loc 1 526 13 is_stmt 1 view .LVU511
@@ -2518,7 +2518,7 @@ ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 1
  1659 00fa 03EB8203 		add	r3, r3, r2, lsl #2
  1660              	.LVL90:
  534:MotorFoc/param_ident.c ****         ParamIdent_ApplyCurrent(target_current, 0.0f);
-ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 43
+ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s 			page 43
 
 
  1661              		.loc 1 534 9 is_stmt 1 view .LVU525
@@ -2578,7 +2578,7 @@ ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 1
  1701 012e 2279     		ldrb	r2, [r4, #4]	@ zero_extendqisi2
  1702              		.loc 1 548 24 view .LVU543
  1703 0130 6A4B     		ldr	r3, .L173+12
-ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 44
+ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s 			page 44
 
 
  1704 0132 03EB8203 		add	r3, r3, r2, lsl #2
@@ -2638,7 +2638,7 @@ ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 1
  1749 017e 2379     		ldrb	r3, [r4, #4]	@ zero_extendqisi2
  558:MotorFoc/param_ident.c ****                 g_paramIdentRuntime.id_sum / (float)PARAM_IDENT_RS_SAMPLE_COUNT;
  1750              		.loc 1 558 44 view .LVU563
-ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 45
+ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s 			page 45
 
 
  1751 0180 DFED5A7A 		vldr.32	s15, .L173+28
@@ -2698,7 +2698,7 @@ ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 1
  1791              	.L147:
  571:MotorFoc/param_ident.c ****             }
  572:MotorFoc/param_ident.c ****         }
-ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 46
+ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s 			page 46
 
 
  573:MotorFoc/param_ident.c ****         break;
@@ -2758,7 +2758,7 @@ ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 1
  1831              	.LVL101:
  581:MotorFoc/param_ident.c ****         {
  1832              		.loc 1 581 53 is_stmt 0 discriminator 3 view .LVU595
-ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 47
+ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s 			page 47
 
 
  1833 0206 DBB2     		uxtb	r3, r3
@@ -2818,7 +2818,7 @@ ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 1
  599:MotorFoc/param_ident.c ****         g_paramIdent.voltage_offset =
  1873              		.loc 1 599 9 is_stmt 1 view .LVU610
  600:MotorFoc/param_ident.c ****             (sum_y - g_paramIdent.result_Rs * sum_x) / (float)PARAM_IDENT_RS_POINT_NUM;
-ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 48
+ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s 			page 48
 
 
  1874              		.loc 1 600 34 is_stmt 0 view .LVU611
@@ -2878,7 +2878,7 @@ ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 1
  1914              		.loc 1 613 9 is_stmt 1 view .LVU630
  1915 0280 5BE0     		b	.L126
  1916              	.LVL109:
-ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 49
+ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s 			page 49
 
 
  1917              	.L161:
@@ -2938,7 +2938,7 @@ ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 1
  1959              		.loc 1 620 9 is_stmt 1 view .LVU640
  1960              		.loc 1 620 12 is_stmt 0 view .LVU641
  1961 02c0 E4B1     		cbz	r4, .L151
-ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 50
+ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s 			page 50
 
 
  1962              		.loc 1 620 22 discriminator 1 view .LVU642
@@ -2998,7 +2998,7 @@ ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 1
  632:MotorFoc/param_ident.c ****         if (g_paramIdentRuntime.state_count >
  2005              		.loc 1 632 9 is_stmt 1 view .LVU652
  2006              		.loc 1 632 32 is_stmt 0 view .LVU653
-ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 51
+ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s 			page 51
 
 
  2007 0314 2368     		ldr	r3, [r4]
@@ -3058,7 +3058,7 @@ ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 1
  662:MotorFoc/param_ident.c ****                 ((uint32_t)g_paramIdent.sample_count * 12U /
  663:MotorFoc/param_ident.c ****                  PARAM_IDENT_LD_SAMPLE_COUNT));
  664:MotorFoc/param_ident.c ****         }
-ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 52
+ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s 			page 52
 
 
  665:MotorFoc/param_ident.c ****         break;
@@ -3118,7 +3118,7 @@ ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 1
  719:MotorFoc/param_ident.c ****     case PARAM_IDENT_STATE_LQ_EXCITE:
  720:MotorFoc/param_ident.c ****         if (ParamIdent_RunAxisExcitation(PARAM_IDENT_AXIS_Q,
  721:MotorFoc/param_ident.c ****             g_paramIdentRuntime.axis_center_voltage,
-ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 53
+ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s 			page 53
 
 
  722:MotorFoc/param_ident.c ****             PARAM_IDENT_LQ_EXCITE_VOLTAGE,
@@ -3178,7 +3178,7 @@ ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 1
  2051              		.loc 1 642 36 is_stmt 0 view .LVU665
  2052 0342 614B     		ldr	r3, .L175
  2053 0344 D3ED076A 		vldr.32	s13, [r3, #28]
-ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 54
+ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s 			page 54
 
 
  642:MotorFoc/param_ident.c ****                 (float)PARAM_IDENT_AXIS_CENTER_SAMPLE_COUNT;
@@ -3238,7 +3238,7 @@ ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 1
  662:MotorFoc/param_ident.c ****                  PARAM_IDENT_LD_SAMPLE_COUNT));
  2095              		.loc 1 662 40 is_stmt 0 view .LVU679
  2096 0388 514A     		ldr	r2, .L175+8
-ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 55
+ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s 			page 55
 
 
  2097 038a 938C     		ldrh	r3, [r2, #36]
@@ -3298,7 +3298,7 @@ ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 1
  679:MotorFoc/param_ident.c ****         g_paramIdent.progress = 83U;
  2136              		.loc 1 679 9 is_stmt 1 view .LVU695
  679:MotorFoc/param_ident.c ****         g_paramIdent.progress = 83U;
-ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 56
+ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s 			page 56
 
 
  2137              		.loc 1 679 35 is_stmt 0 view .LVU696
@@ -3358,7 +3358,7 @@ ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 1
  2177 03ec 28B1     		cbz	r0, .L156
  691:MotorFoc/param_ident.c ****         }
  2178              		.loc 1 691 13 is_stmt 1 view .LVU711
-ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 57
+ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s 			page 57
 
 
  691:MotorFoc/param_ident.c ****         }
@@ -3418,7 +3418,7 @@ ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 1
  2218 0424 77EE877A 		vadd.f32	s15, s15, s14
  2219 0428 C4ED077A 		vstr.32	s15, [r4, #28]
  2220              	.L158:
-ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 58
+ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s 			page 58
 
 
  706:MotorFoc/param_ident.c **** 
@@ -3478,7 +3478,7 @@ ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 1
  2261              		.loc 1 720 12 discriminator 1 view .LVU740
  2262 0470 28B1     		cbz	r0, .L159
  725:MotorFoc/param_ident.c ****             g_paramIdent.state = PARAM_IDENT_STATE_LQ_CALC;
-ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 59
+ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s 			page 59
 
 
  2263              		.loc 1 725 13 is_stmt 1 view .LVU741
@@ -3538,7 +3538,7 @@ ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 1
  2303              		.loc 1 742 13 view .LVU755
  2304 04a6 48E7     		b	.L126
  2305              	.L160:
-ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 60
+ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s 			page 60
 
 
  744:MotorFoc/param_ident.c ****         g_paramIdent.lq_voltage_offset = voltage_offset_result;
@@ -3598,7 +3598,7 @@ ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 1
  755:MotorFoc/param_ident.c **** 
  756:MotorFoc/param_ident.c **** 
  757:MotorFoc/param_ident.c **** // 把这几个变量加到全局（方便 Watch 观察）
-ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 61
+ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s 			page 61
 
 
  758:MotorFoc/param_ident.c **** volatile uint16_t  PP_Start_Cnt = 0;       // 起步编码器值
@@ -3658,7 +3658,7 @@ ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 1
  2389 0030 38D0     		beq	.L180
  2390 0032 022B     		cmp	r3, #2
  2391 0034 50D0     		beq	.L181
-ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 62
+ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s 			page 62
 
 
  2392 0036 3BBB     		cbnz	r3, .L182
@@ -3718,7 +3718,7 @@ ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 1
  2435              		.loc 1 787 28 is_stmt 0 view .LVU793
  2436 007c 3A4B     		ldr	r3, .L194+28
  2437 007e 0022     		movs	r2, #0
-ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 63
+ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s 			page 63
 
 
  2438 0080 1A60     		str	r2, [r3]
@@ -3778,7 +3778,7 @@ ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 1
  2446              		.loc 1 833 17 is_stmt 0 view .LVU797
  2447 0088 3B48     		ldr	r0, .L194+44
  2448 008a 304B     		ldr	r3, .L194
-ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 64
+ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s 			page 64
 
 
  2449 008c 1B68     		ldr	r3, [r3]	@ float
@@ -3838,7 +3838,7 @@ ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 1
  2490 00cc 0022     		movs	r2, #0
  2491 00ce 1A60     		str	r2, [r3]
  799:MotorFoc/param_ident.c ****             }
-ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 65
+ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s 			page 65
 
 
  2492              		.loc 1 799 17 is_stmt 1 view .LVU813
@@ -3898,7 +3898,7 @@ ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 1
  813:MotorFoc/param_ident.c ****                 
  2533              		.loc 1 813 49 is_stmt 0 view .LVU827
  2534 0104 1388     		ldrh	r3, [r2]
-ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 66
+ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s 			page 66
 
 
  2535 0106 1BB2     		sxth	r3, r3
@@ -3958,7 +3958,7 @@ ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 1
  2575              	.LVL144:
  2576              	.L186:
  813:MotorFoc/param_ident.c ****                 
-ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 67
+ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s 			page 67
 
 
  2577              		.loc 1 813 68 discriminator 2 view .LVU842
@@ -4018,7 +4018,7 @@ ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 1
  843:MotorFoc/param_ident.c **** // volatile int      PP_Result = 0;        // 最终算出来的极对数
  844:MotorFoc/param_ident.c **** 
  845:MotorFoc/param_ident.c **** uint32_t   pp_hold_timer = 0;    // 保持计时器
-ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 68
+ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s 			page 68
 
 
  846:MotorFoc/param_ident.c **** float      pp_voltage = 0.0f;    // 软启动电压
@@ -4078,7 +4078,7 @@ ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 1
  2665 003a 4D48     		ldr	r0, .L209+16
  2666 003c 0023     		movs	r3, #0
  2667 003e 8360     		str	r3, [r0, #8]	@ float
-ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 69
+ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s 			page 69
 
 
  861:MotorFoc/param_ident.c ****             Ipark.Ds = pp_voltage;
@@ -4138,7 +4138,7 @@ ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 1
  2710              		.loc 1 872 31 is_stmt 0 view .LVU874
  2711 0072 444A     		ldr	r2, .L209+36
  2712 0074 1370     		strb	r3, [r2]
-ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 70
+ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s 			page 70
 
 
  873:MotorFoc/param_ident.c ****                 PP_State = 2;            
@@ -4198,7 +4198,7 @@ ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 1
  885:MotorFoc/param_ident.c **** 
  886:MotorFoc/param_ident.c ****             pp_hold_timer++;
  2755              		.loc 1 886 13 view .LVU891
-ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 71
+ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s 			page 71
 
 
  2756              		.loc 1 886 26 is_stmt 0 view .LVU892
@@ -4258,7 +4258,7 @@ ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 1
  2794              		.loc 1 902 17 is_stmt 1 view .LVU906
  2795              		.loc 1 902 30 is_stmt 0 view .LVU907
  2796 00e2 284A     		ldr	r2, .L209+36
-ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 72
+ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s 			page 72
 
 
  2797 00e4 1378     		ldrb	r3, [r2]	@ zero_extendqisi2
@@ -4318,7 +4318,7 @@ ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 1
  2835              		.loc 1 918 28 is_stmt 0 view .LVU922
  2836 010e 204B     		ldr	r3, .L209+48
  2837 0110 0022     		movs	r2, #0
-ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 73
+ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s 			page 73
 
 
  2838 0112 1A74     		strb	r2, [r3, #16]
@@ -4378,7 +4378,7 @@ ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 1
  2879 014e 134B     		ldr	r3, .L209+60
  2880              	.LVL163:
  2881              		.loc 1 931 40 view .LVU939
-ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 74
+ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s 			page 74
 
 
  2882 0150 C3ED057A 		vstr.32	s15, [r3, #20]	@ int
@@ -4438,7 +4438,7 @@ ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 1
  2927              	.LBE6:
  2928              		.cfi_endproc
  2929              	.LFE288:
-ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 75
+ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s 			page 75
 
 
  2931              		.section	.bss.total_elec_angle.0,"aw",%nobits
@@ -4498,7 +4498,7 @@ ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 1
  3006              	PP_Diff_Cnt:
  3007 0000 0000     		.space	2
  3008              		.global	PP_End_Cnt
-ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 76
+ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s 			page 76
 
 
  3009              		.section	.bss.PP_End_Cnt,"aw",%nobits
@@ -4545,103 +4545,103 @@ ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 1
  3052              		.file 9 "MotorFoc/motor_ctrl.h"
  3053              		.file 10 "MotorFoc/fault.h"
  3054              		.file 11 "MotorFoc/sen.h"
-ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 77
+ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s 			page 77
 
 
 DEFINED SYMBOLS
                             *ABS*:00000000 param_ident.c
-C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s:21     .text.ParamIdent_IsFinitePositive:00000000 $t
-C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s:26     .text.ParamIdent_IsFinitePositive:00000000 ParamIdent_IsFinitePositive
-C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s:65     .text.ParamIdent_IsFinitePositive:00000034 $d
-C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s:70     .text.ParamIdent_IsFinite:00000000 $t
-C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s:75     .text.ParamIdent_IsFinite:00000000 ParamIdent_IsFinite
-C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s:115    .text.ParamIdent_IsFinite:00000038 $d
-C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s:121    .text.ParamIdent_ActualVoltage:00000000 $t
-C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s:126    .text.ParamIdent_ActualVoltage:00000000 ParamIdent_ActualVoltage
-C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s:149    .text.ParamIdent_ActualVoltage:00000014 $d
-C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s:154    .text.ParamIdent_ResetAxisSamples:00000000 $t
-C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s:159    .text.ParamIdent_ResetAxisSamples:00000000 ParamIdent_ResetAxisSamples
-C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s:209    .text.ParamIdent_ResetAxisSamples:00000024 $d
-C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s:3034   .bss.g_paramIdentRuntime:00000000 g_paramIdentRuntime
-C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s:3041   .bss.g_paramIdent:00000000 g_paramIdent
-C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s:215    .text.ParamIdent_RampReference:00000000 $t
-C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s:220    .text.ParamIdent_RampReference:00000000 ParamIdent_RampReference
-C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s:284    .text.ParamIdent_RampReference:00000050 $d
-C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s:289    .text.ParamIdent_CalculateInductance:00000000 $t
-C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s:294    .text.ParamIdent_CalculateInductance:00000000 ParamIdent_CalculateInductance
-C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s:438    .text.ParamIdent_CalculateInductance:000000b4 $d
-C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s:445    .text.ParamIdent_ApplyVoltage:00000000 $t
-C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s:450    .text.ParamIdent_ApplyVoltage:00000000 ParamIdent_ApplyVoltage
-C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s:551    .text.ParamIdent_ApplyVoltage:00000054 $d
-C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s:560    .text.ParamIdent_RunAxisExcitation:00000000 $t
-C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s:565    .text.ParamIdent_RunAxisExcitation:00000000 ParamIdent_RunAxisExcitation
-C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s:880    .text.ParamIdent_RunAxisExcitation:00000194 $d
-C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s:892    .text.ParamIdent_ApplyCurrent:00000000 $t
-C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s:897    .text.ParamIdent_ApplyCurrent:00000000 ParamIdent_ApplyCurrent
-C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s:972    .text.ParamIdent_ApplyCurrent:00000040 $d
-C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s:981    .text.ParamIdent_Finish:00000000 $t
-C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s:986    .text.ParamIdent_Finish:00000000 ParamIdent_Finish
-C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s:1099   .text.ParamIdent_Finish:00000060 $d
-C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s:1109   .text.ParamIdent_Reset:00000000 $t
-C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s:1115   .text.ParamIdent_Reset:00000000 ParamIdent_Reset
-C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s:1254   .text.ParamIdent_Reset:00000070 $d
-C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s:1260   .text.ParamIdent_IsRunning:00000000 $t
-C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s:1266   .text.ParamIdent_IsRunning:00000000 ParamIdent_IsRunning
-C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s:1286   .text.ParamIdent_IsRunning:00000010 $d
-C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s:1291   .text.ParamIdent_Start:00000000 $t
-C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s:1297   .text.ParamIdent_Start:00000000 ParamIdent_Start
-C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s:1388   .text.ParamIdent_Start:00000054 $d
-C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s:1396   .text.ParamIdent_MonitorModeExit:00000000 $t
-C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s:1402   .text.ParamIdent_MonitorModeExit:00000000 ParamIdent_MonitorModeExit
-C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s:1466   .text.ParamIdent_MonitorModeExit:00000038 $d
-C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s:1473   .text.ParamIdent_Run20kHz:00000000 $t
-C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s:1479   .text.ParamIdent_Run20kHz:00000000 ParamIdent_Run20kHz
-C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s:1522   .text.ParamIdent_Run20kHz:00000018 $d
-C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s:1533   .text.ParamIdent_Run20kHz:0000002e $t
-C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s:1975   .text.ParamIdent_Run20kHz:000002d0 $d
-C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s:3026   .rodata.g_paramIdentRsCurrent:00000000 g_paramIdentRsCurrent
-C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s:1989   .text.ParamIdent_Run20kHz:000002fc $t
-C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s:2334   .text.ParamIdent_Run20kHz:000004c8 $d
-C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s:2346   .text.paramidentParis:00000000 $t
-C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s:2352   .text.paramidentParis:00000000 paramidentParis
-C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s:2596   .text.paramidentParis:0000014c $d
-ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s 			page 78
+C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s:21     .text.ParamIdent_IsFinitePositive:00000000 $t
+C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s:26     .text.ParamIdent_IsFinitePositive:00000000 ParamIdent_IsFinitePositive
+C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s:65     .text.ParamIdent_IsFinitePositive:00000034 $d
+C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s:70     .text.ParamIdent_IsFinite:00000000 $t
+C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s:75     .text.ParamIdent_IsFinite:00000000 ParamIdent_IsFinite
+C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s:115    .text.ParamIdent_IsFinite:00000038 $d
+C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s:121    .text.ParamIdent_ActualVoltage:00000000 $t
+C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s:126    .text.ParamIdent_ActualVoltage:00000000 ParamIdent_ActualVoltage
+C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s:149    .text.ParamIdent_ActualVoltage:00000014 $d
+C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s:154    .text.ParamIdent_ResetAxisSamples:00000000 $t
+C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s:159    .text.ParamIdent_ResetAxisSamples:00000000 ParamIdent_ResetAxisSamples
+C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s:209    .text.ParamIdent_ResetAxisSamples:00000024 $d
+C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s:3034   .bss.g_paramIdentRuntime:00000000 g_paramIdentRuntime
+C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s:3041   .bss.g_paramIdent:00000000 g_paramIdent
+C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s:215    .text.ParamIdent_RampReference:00000000 $t
+C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s:220    .text.ParamIdent_RampReference:00000000 ParamIdent_RampReference
+C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s:284    .text.ParamIdent_RampReference:00000050 $d
+C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s:289    .text.ParamIdent_CalculateInductance:00000000 $t
+C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s:294    .text.ParamIdent_CalculateInductance:00000000 ParamIdent_CalculateInductance
+C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s:438    .text.ParamIdent_CalculateInductance:000000b4 $d
+C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s:445    .text.ParamIdent_ApplyVoltage:00000000 $t
+C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s:450    .text.ParamIdent_ApplyVoltage:00000000 ParamIdent_ApplyVoltage
+C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s:551    .text.ParamIdent_ApplyVoltage:00000054 $d
+C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s:560    .text.ParamIdent_RunAxisExcitation:00000000 $t
+C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s:565    .text.ParamIdent_RunAxisExcitation:00000000 ParamIdent_RunAxisExcitation
+C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s:880    .text.ParamIdent_RunAxisExcitation:00000194 $d
+C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s:892    .text.ParamIdent_ApplyCurrent:00000000 $t
+C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s:897    .text.ParamIdent_ApplyCurrent:00000000 ParamIdent_ApplyCurrent
+C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s:972    .text.ParamIdent_ApplyCurrent:00000040 $d
+C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s:981    .text.ParamIdent_Finish:00000000 $t
+C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s:986    .text.ParamIdent_Finish:00000000 ParamIdent_Finish
+C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s:1099   .text.ParamIdent_Finish:00000060 $d
+C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s:1109   .text.ParamIdent_Reset:00000000 $t
+C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s:1115   .text.ParamIdent_Reset:00000000 ParamIdent_Reset
+C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s:1254   .text.ParamIdent_Reset:00000070 $d
+C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s:1260   .text.ParamIdent_IsRunning:00000000 $t
+C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s:1266   .text.ParamIdent_IsRunning:00000000 ParamIdent_IsRunning
+C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s:1286   .text.ParamIdent_IsRunning:00000010 $d
+C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s:1291   .text.ParamIdent_Start:00000000 $t
+C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s:1297   .text.ParamIdent_Start:00000000 ParamIdent_Start
+C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s:1388   .text.ParamIdent_Start:00000054 $d
+C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s:1396   .text.ParamIdent_MonitorModeExit:00000000 $t
+C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s:1402   .text.ParamIdent_MonitorModeExit:00000000 ParamIdent_MonitorModeExit
+C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s:1466   .text.ParamIdent_MonitorModeExit:00000038 $d
+C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s:1473   .text.ParamIdent_Run20kHz:00000000 $t
+C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s:1479   .text.ParamIdent_Run20kHz:00000000 ParamIdent_Run20kHz
+C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s:1522   .text.ParamIdent_Run20kHz:00000018 $d
+C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s:1533   .text.ParamIdent_Run20kHz:0000002e $t
+C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s:1975   .text.ParamIdent_Run20kHz:000002d0 $d
+C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s:3026   .rodata.g_paramIdentRsCurrent:00000000 g_paramIdentRsCurrent
+C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s:1989   .text.ParamIdent_Run20kHz:000002fc $t
+C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s:2334   .text.ParamIdent_Run20kHz:000004c8 $d
+C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s:2346   .text.paramidentParis:00000000 $t
+C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s:2352   .text.paramidentParis:00000000 paramidentParis
+C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s:2596   .text.paramidentParis:0000014c $d
+ARM GAS  C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s 			page 78
 
 
-C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s:2952   .bss.pp_state.3:00000000 pp_state.3
-C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s:2947   .bss.current_voltage.2:00000000 current_voltage.2
-C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s:2941   .bss.spin_timer.1:00000000 spin_timer.1
-C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s:3020   .bss.PP_Start_Cnt:00000000 PP_Start_Cnt
-C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s:2935   .bss.total_elec_angle.0:00000000 total_elec_angle.0
-C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s:3013   .bss.PP_End_Cnt:00000000 PP_End_Cnt
-C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s:3006   .bss.PP_Diff_Cnt:00000000 PP_Diff_Cnt
-C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s:2618   .text.ParamIdent_PolePairsTask:00000000 $t
-C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s:2624   .text.ParamIdent_PolePairsTask:00000000 ParamIdent_PolePairsTask
-C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s:2911   .text.ParamIdent_PolePairsTask:00000160 $d
-C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s:2999   .bss.PP_State:00000000 PP_State
-C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s:2973   .bss.pp_voltage:00000000 pp_voltage
-C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s:2980   .bss.pp_hold_timer:00000000 pp_hold_timer
-C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s:2959   .bss.PP_Last_Cnt:00000000 PP_Last_Cnt
-C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s:2966   .bss.PP_Total_Diff:00000000 PP_Total_Diff
-C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s:2986   .bss.PP_Step_Index:00000000 PP_Step_Index
-C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s:2932   .bss.total_elec_angle.0:00000000 $d
-C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s:2938   .bss.spin_timer.1:00000000 $d
-C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s:2944   .bss.current_voltage.2:00000000 $d
-C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s:2953   .bss.pp_state.3:00000000 $d
-C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s:2956   .bss.PP_Last_Cnt:00000000 $d
-C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s:2963   .bss.PP_Total_Diff:00000000 $d
-C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s:2970   .bss.pp_voltage:00000000 $d
-C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s:2977   .bss.pp_hold_timer:00000000 $d
-C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s:2987   .bss.PP_Step_Index:00000000 $d
-C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s:2993   .bss.PP_Step_Cnts:00000000 PP_Step_Cnts
-C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s:2990   .bss.PP_Step_Cnts:00000000 $d
-C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s:3000   .bss.PP_State:00000000 $d
-C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s:3003   .bss.PP_Diff_Cnt:00000000 $d
-C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s:3010   .bss.PP_End_Cnt:00000000 $d
-C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s:3017   .bss.PP_Start_Cnt:00000000 $d
-C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s:3023   .rodata.g_paramIdentRsCurrent:00000000 $d
-C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s:3031   .bss.g_paramIdentRuntime:00000000 $d
-C:\Users\sunhao\AppData\Local\Temp\ccLlrEpk.s:3038   .bss.g_paramIdent:00000000 $d
+C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s:2952   .bss.pp_state.3:00000000 pp_state.3
+C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s:2947   .bss.current_voltage.2:00000000 current_voltage.2
+C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s:2941   .bss.spin_timer.1:00000000 spin_timer.1
+C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s:3020   .bss.PP_Start_Cnt:00000000 PP_Start_Cnt
+C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s:2935   .bss.total_elec_angle.0:00000000 total_elec_angle.0
+C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s:3013   .bss.PP_End_Cnt:00000000 PP_End_Cnt
+C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s:3006   .bss.PP_Diff_Cnt:00000000 PP_Diff_Cnt
+C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s:2618   .text.ParamIdent_PolePairsTask:00000000 $t
+C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s:2624   .text.ParamIdent_PolePairsTask:00000000 ParamIdent_PolePairsTask
+C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s:2911   .text.ParamIdent_PolePairsTask:00000160 $d
+C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s:2999   .bss.PP_State:00000000 PP_State
+C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s:2973   .bss.pp_voltage:00000000 pp_voltage
+C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s:2980   .bss.pp_hold_timer:00000000 pp_hold_timer
+C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s:2959   .bss.PP_Last_Cnt:00000000 PP_Last_Cnt
+C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s:2966   .bss.PP_Total_Diff:00000000 PP_Total_Diff
+C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s:2986   .bss.PP_Step_Index:00000000 PP_Step_Index
+C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s:2932   .bss.total_elec_angle.0:00000000 $d
+C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s:2938   .bss.spin_timer.1:00000000 $d
+C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s:2944   .bss.current_voltage.2:00000000 $d
+C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s:2953   .bss.pp_state.3:00000000 $d
+C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s:2956   .bss.PP_Last_Cnt:00000000 $d
+C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s:2963   .bss.PP_Total_Diff:00000000 $d
+C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s:2970   .bss.pp_voltage:00000000 $d
+C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s:2977   .bss.pp_hold_timer:00000000 $d
+C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s:2987   .bss.PP_Step_Index:00000000 $d
+C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s:2993   .bss.PP_Step_Cnts:00000000 PP_Step_Cnts
+C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s:2990   .bss.PP_Step_Cnts:00000000 $d
+C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s:3000   .bss.PP_State:00000000 $d
+C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s:3003   .bss.PP_Diff_Cnt:00000000 $d
+C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s:3010   .bss.PP_End_Cnt:00000000 $d
+C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s:3017   .bss.PP_Start_Cnt:00000000 $d
+C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s:3023   .rodata.g_paramIdentRsCurrent:00000000 $d
+C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s:3031   .bss.g_paramIdentRuntime:00000000 $d
+C:\Users\sunhao\AppData\Local\Temp\ccZuHGSN.s:3038   .bss.g_paramIdent:00000000 $d
 
 UNDEFINED SYMBOLS
 AdcPara

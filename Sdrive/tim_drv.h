@@ -15,6 +15,7 @@ typedef struct
     uint16_t SpeedClock;  /**< 可用于对 ADC 控制周期分频的测速计数器。 */
 }ENCOSPEED;
 extern ENCOSPEED EnCoSpeed;
+extern float SpeedMrpmTemp;
 
 
 /** @brief 根据 TIM3 计数计算 0..2PI 范围内的转子电角度。 */
