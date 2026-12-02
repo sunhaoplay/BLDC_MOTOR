@@ -7,7 +7,8 @@
  */
 
 #include "motor_ctrl.h"
-
+#include "smo.h"
+#include "hfi.h"
 /** 0..359 度的 0.5*cos(theta) 查表值，用作强拖 alpha 轴电压。 */
 const float ualpha_tab[360] = {
 	0.500000f, 0.499924f, 0.499695f, 0.499315f, 0.498782f, 0.498097f, 0.497261f, 0.496273f, 0.495134f, 0.493844f,
@@ -313,18 +314,18 @@ void MotorInit(void)
 	Motor.Ls = MOTOR_Ls; // 电机相电感
 	//	Motor.Ib = 3;												//电机的额定相电流
 	//	Motor.Vb = 7;												//电机额定相电压  母线电压*sqrt(3)/3
-	// PllSmoPara.Kp = 540.35f;  // 阻尼比为1，带宽为43Hz		Kp=2ζω0			ω0=2pi
-	// PllSmoPara.Ki = 72995.6f; // Ki=(ω0)^2
+	PllSmoPara.Kp = 540.35f;  // 阻尼比为1，带宽为43Hz		Kp=2ζω0			ω0=2pi
+	PllSmoPara.Ki = 72995.6f; // Ki=(ω0)^2
 	// PllHfiPara.Kp = 540.35f;  // 阻尼比为1，带宽为50Hz		Kp=2ζω0/k2			ω0=2pi
 	// PllHfiPara.Ki = 72995.6f; // Ki=(ω0)^2/k2
 
-	// SensorLess.Speed_Max = 2000;   // 定义无感速度目标值
-	// SensorLess.w1 = 250 * Motor.P; // 低速临界值
-	// SensorLess.w2 = 350 * Motor.P; // 高速临界值
+	SensorLess.Speed_Max = 2000;   // 定义无感速度目标值
+	SensorLess.w1 = 250 * Motor.P; // 低速临界值
+	SensorLess.w2 = 350 * Motor.P; // 高速临界值
 
 	// Para.SpeedRef = 2000;
 	// Para.CurRef = 0.5f;
-	// Para.IfCurrent = IF_CUR_MAX;
+	Para.IfCurrent = IF_CUR_MAX;
 
 	// FluxInit(&flux);
 

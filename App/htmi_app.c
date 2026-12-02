@@ -117,6 +117,8 @@ void HmiTask(void)
 
 	case KEY4_DOUBLE_PRESS:
 	{
+		MotorRun();				  // 启动PWM
+		Motor.CtrlMode = IF_CTRL; 
 		// ParamIdent_Start();
 	}
 	break;
@@ -136,8 +138,8 @@ void HmiTask(void)
 
 	case KEY1_DOUBLE_PRESS:
 	{
-		// MotorRun();				 // 启动PWM
-		// Motor.CtrlMode = IF_SMO; // 低速IF高速SMO
+		MotorRun();				 // 启动PWM
+		Motor.CtrlMode = IF_SMO; // 低速IF高速SMO
 	}
 	break;
 
